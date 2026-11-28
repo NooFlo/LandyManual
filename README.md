@@ -17,6 +17,8 @@ All content is derived exclusively from the official Land Rover workshop documen
 | [06 — References](docs/06-references.md) | LR Workshop links (servicing schedule, manuals), source document mirrors, diagnostic equipment references |
 | [07 — Electrical Wiring](docs/07-electrical-wiring.md) | Official wiring diagram publications (LHD/RHD), wire colour codes, connector/pin notation, circuit section map, ECM/ABS/cluster connector pin functions |
 | [08 — Parts Catalogues](docs/08-parts-catalogues.md) | JLR Classic Parts (L316) catalogue, VIN decoding and change points, extracted genuine part numbers by assembly, older PDF parts catalogues |
+| [09 — Battery Care](docs/09-battery-care.md) | Official Battery Care Manual content: lead-calcium battery, OCV thresholds, charging system test, quiescent drain testing (<21 mA / 30 min) |
+| [10 — Coverage Audit](docs/10-coverage-audit.md) | System-by-system coverage map and remaining gaps with the plan to close them |
 
 ## Vehicle at a glance
 
