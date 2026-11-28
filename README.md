@@ -14,6 +14,7 @@ All content is derived exclusively from the official Land Rover workshop documen
 | [03 — Step-by-Step Service Guides](docs/03-step-by-step-service-guides.md) | Task-by-task service procedures (oil, fuel filter, air cleaner, cooling, brakes, clutch, oils, belt, glow plugs, steering, battery, wading follow-up) mapped to the exact WSM sections |
 | [04 — Troubleshooting Guide](docs/04-troubleshooting-guide.md) | Symptom → system → WSM Diagnosis and Testing map: engine, fuel, cooling, electrics, clutch/gearbox, transfer case, brakes, steering, axles, HVAC/body |
 | [05 — General Information & Safety](docs/05-general-information-and-safety.md) | Manual conventions, Warnings/Cautions/Notes, workshop practices, T4 diagnostics, genuine parts and torque policy, battery and dynamometer cautions |
+| [06 — References](docs/06-references.md) | LR Workshop links (servicing schedule, manuals), source document mirrors, diagnostic equipment references |
 
 ## Vehicle at a glance
 
