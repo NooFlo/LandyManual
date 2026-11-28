@@ -20,6 +20,10 @@ Relevant pages:
   - [scribd.com mirror](https://www.scribd.com/document/657993030/Land-Rover-2010-06-Defender-My07-Workshop-Manual-Complete)
 - **Defender (2.4D) Maintenance Check Sheet** (JLR12 63 10_1E): [defender2.net gallery PDF](https://www.defender2.net/gallery/albums/userpics/11337/Defender%202.4D%20Maintenance%20Check%20Sheet%20-%20miles.pdf)
 
+## Electrical wiring documentation
+
+Full wiring harness, connector and cable-colour data is covered in [07-electrical-wiring.md](07-electrical-wiring.md), based on the official Defender Electric Wiring Diagrams (JLR 13 30 10_2E RHD / JLR 14 46 21_1E LHD) and the Electrical Reference Library.
+
 ## Diagnostic equipment references
 
 - The WSM (100-00) specifies the Land Rover **T4** diagnostic system for interrogating the ECM, ABS, instrument cluster and other modules. Modern equivalents used by specialists include the JLR-approved diagnostic tools and dedicated units such as the Nanocom Evolution (Defender Puma 2.4/2.2 EMS and IPAC user guide is available from [Blackbox Solutions support resources](https://nanocom-diagnostics.com/)).
