@@ -121,6 +121,20 @@ Note: the engine is a common-rail (HPCR) diesel — follow high-pressure fuel ca
 | Window regulator faults | 501-11 Glass, Frames and Mechanisms |
 | Wiper/washer faults | 501-16 Wipers and Washers |
 
+## Water leaks into the cabin — WSM 501-25C procedure
+
+The full WSM 501-25C *Body Repairs — Water Leaks* diagnosis (pp. 1182–1183 of 1212) is extracted below.
+
+**Approach:** sealing charts in 501-25B *Corrosion Protection* show the bodyshell areas most likely to be affected by accident damage and water leaks. Never conclude from visual evidence alone — a wet footwell does not mean the windscreen seal is at fault; the source is often elsewhere.
+
+**Recommended detection equipment:** hand-operated garden sprayer (pressure/jet adjustable), wet/dry vacuum cleaner, dry absorbent cloths, battery torch, small mirror, weatherstrip locating tool, trim panel remover, small wooden/plastic wedges, dry compressed air, hot air blower, sealer applicators, ultrasonic leak detector.
+
+**Zone sequence:** consider the vehicle in three sections — front interior space, rear passenger space (where applicable), rear loadspace/boot. Using customer information, identify the area, then find the actual entry point.
+
+**Testing:** start at the **lowest point and work slowly upwards** so water cascading from a higher test does not mask the real leak (e.g. testing the windscreen first can leak through a bulkhead grommet into the footwell and be misread as a windscreen seal fault). Use a garden sprayer to direct a jet or fine spray; inspect with mirror and **battery** torch (never a mains inspection lamp). Visually examine door aperture seals, grommets and weatherstrips for damage, deterioration or misalignment, and the door fit against the seals.
+
+**Rectification:** renew any door aperture seal or weatherstrip that is damaged, misaligned or deteriorated; check all body seals are correctly located on their mounting flanges (use a locating tool); dry out seams with compressed air and/or hot air blower; apply sealant on the **outside** of the joint wherever possible; when sealing between screen glass and weatherstrip (or glass and body on direct glazing) avoid removing the glass — apply the approved material at the glass-to-weatherstrip or glass-to-body joint.
+
 ## Diagnostic equipment note
 
 The WSM directs that the Land Rover **T4** TestBook-style diagnostic system "must be used where specified" (WSM 100-00, *Fault Diagnostic Equipment*) to interrogate the ECM (303-14), ABS (206-09), instrument cluster (413-01) and other electronic systems. Aftermarket equivalents exist, but the WSM procedures and fault-code interpretations are written around T4.

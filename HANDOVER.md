@@ -9,7 +9,7 @@ This document hands the project to a local session whose goal is to close every 
 - **Honesty rule (hard):** never invent a torque value, capacity, pin assignment or part number. If it can't be extracted, write "refer to WSM section X Specification" and say so in the doc. Every extracted fact should be traceable to a publication.
 - **Repo:** `NooFlo/LandyManual`, GitHub delivery via existing draft **PR #1** on branch `vibe/defender-24-tdi-docs-382c66`. Continue committing and pushing to that same branch (update the PR in place; never delete the branch). `gh` CLI is authenticated. No PR template in the repo.
 
-## 2. Current state (13 docs)
+## 2. Current state (14 docs)
 
 | File | Content |
 |---|---|
@@ -25,6 +25,9 @@ This document hands the project to a local session whose goal is to close every 
 | docs/08-parts-catalogues.md | JLR Classic Parts L316, VIN decode, extracted part numbers |
 | docs/09-battery-care.md | Battery Care Manual (JLR 13 65 10_1E) full extraction |
 | docs/10-coverage-audit.md | System coverage map + the gap list (target of this session) |
+| docs/11-torques-and-capacities.md | **NEW (gap-closure session):** every WSM-8935 Specification block — torque tables with staged sequences, fluid capacities/specifications, wear limits, page-cited |
+
+**Gap-closure session update:** the complete WSM-8935 PDF (80 MB, 1212 pages) was supplied locally and text-extracted. Gap 1 is CLOSED (docs/11); the WSM 501-25C water-leak diagnosis (Gap 6) is extracted into docs/04; WSM 100-02 jacking/lifting/recovery is extracted into docs/05. Gaps 2 (EWD pin tables) and 5 (Owner's Handbook data) remain blocked: fuddymuckers.co.uk refuses automated access from this environment — supply those PDFs locally to close them.
 | docs/.vibe tool-results | (if present) OCR/extraction working data — do not commit |
 
 ## 3. Master source list (verified reachable, with extraction behaviour)

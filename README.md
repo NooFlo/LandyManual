@@ -19,6 +19,7 @@ All content is derived exclusively from the official Land Rover workshop documen
 | [08 — Parts Catalogues](docs/08-parts-catalogues.md) | JLR Classic Parts (L316) catalogue, VIN decoding and change points, extracted genuine part numbers by assembly, older PDF parts catalogues |
 | [09 — Battery Care](docs/09-battery-care.md) | Official Battery Care Manual content: lead-calcium battery, OCV thresholds, charging system test, quiescent drain testing (<21 mA / 30 min) |
 | [10 — Coverage Audit](docs/10-coverage-audit.md) | System-by-system coverage map and remaining gaps with the plan to close them |
+| [11 — Torques and Capacities](docs/11-torques-and-capacities.md) | Every Specification-block value from the WSM: torque wrench settings (with staged sequences), fluid capacities and specifications (coolant, MT82, transfer case, diffs, fuel tanks, A/C), wear limits — page-cited to WSM-8935 |
 
 ## Vehicle at a glance
 

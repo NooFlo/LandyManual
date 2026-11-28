@@ -20,9 +20,12 @@ The manual is structured into five sections:
 | 4 | Electrical | 816 |
 | 5 | Body and Paint | 985 |
 
-Publicly readable text mirrors of this manual (used for extraction):
+Publicly readable text mirrors of this manual (used for initial extraction):
 - [pdfcoffee.com — Land Rover 2.4L Td4 Puma Duratorq (WSM text)](https://pdfcoffee.com/land-rover-24l-td4-puma-duratorq-3-pdf-free.html)
 - [scribd.com — Land Rover 2010.06 Defender MY07 Workshop Manual Complete](https://www.scribd.com/document/657993030/Land-Rover-2010-06-Defender-My07-Workshop-Manual-Complete)
+- [fuddymuckers.co.uk — DEF_MY12_Workshop_Manual.pdf (68 MB full copy)](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_MY12_Workshop_Manual.pdf) — blocked to automated fetch; use a browser
+
+**Primary extraction source (local):** the complete PDF was supplied locally as `land-rover-defender-2007-workshop-manual-wsm-8935.pdf` (80 MB, 1212 pages, text-extractable with `pdftotext -layout`). All torque, capacity and specification data in 11-torques-and-capacities.md, the water-leak diagnosis in 04, and the jacking/lifting/recovery data in 05 were transcribed from this copy, with page citations ("p. N of 1212") throughout.
 
 ## 2. Defender (2.4D) Maintenance Check Sheet
 
@@ -41,4 +44,4 @@ The full WSM is a 1212-page copyrighted publication. This repository:
 - Reproduces service interval data, cautions and scheduling rules **verbatim where extracted** from the official documents above.
 - Provides **task guides** that map each mechanical job to the exact WSM section and procedure names.
 
-Torque wrench settings, fluid capacities and dimensional specifications are given **only in the Specification block of each WSM section** and are not reproduced here; each guide states exactly which WSM section to read them from. Per the manual: *"Torque wrench setting figures, where given, must be adhered to."*
+Torque wrench settings, fluid capacities and dimensional specifications live in the **Specification block of each WSM section**. The complete set of Specification-block values for the 2.4 TDI (torques with staged sequences, fluid capacities and specifications, wear limits) is now reproduced in [11-torques-and-capacities.md](11-torques-and-capacities.md), transcribed with page citations from the local WSM-8935 PDF. Per the manual: *"Torque wrench setting figures, where given, must be adhered to."*
