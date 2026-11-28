@@ -75,6 +75,16 @@ Part-number key: plain number = Genuine (Land Rover boxed); `P1` suffix = OEM; `
 
 *(Sections from Lighting onwards — brakes, suspension, steering, clutch, transmission, cooling, HVAC, engine — are in the linked PDF; fetch reached the washer section before the extraction limit. Contact me with the assemblies you need most and I'll extract them in targeted follow-ups.)*
 
+## 4a. Gap 3 — documents with exploded/assembly drawings (audit)
+
+**Finding: there is no freely downloadable official Land Rover PDF parts catalogue for the Puma (L316) Defender.** The official exploded-view drawings with callout IDs and part numbers for this vehicle live in the Microcat-based **JLR Classic Parts** website as interactive diagrams (specification data, schematic diagrams and supersession information per assembly). Free downloadable documents that cover assemblies:
+
+1. **JLR Classic Parts (official, interactive):** the assembly tree is bot-fetchable per category. URL pattern: `https://parts.jaguarlandroverclassic.com/parts/index/hierarchy/id/<model.category[.subcategory]>/brand/land-rover/`. Verified example — **Front Axle** (`id/10.55838.56333/`) lists the exploded-drawing groups with VIN applicability: Case Assembly Front, Crownwheel & Pinion (Front 2-Pin / Front 4-Pin), Differential Assembly, Drive Shafts, Front Axle Assembly (90/110/130 wheelbase), Front Axle Hub, Swivel Pin Housing — all `((V)FROM7A000001)`. Each group opens the drawing with callout IDs and part numbers in a browser. Category IDs found: Axles & Suspension `10.55838` (Front Axle `…56333`), Body & Chassis `10.55839` (Chassis `…56339`).
+2. **Rimmer QuickFinder (free PDF, integrated above):** per-assembly line illustrations with genuine part numbers — the best free PDF document for 2007-on assemblies.
+3. **landrover-club.net — "defender 90 110 parts catalogue.pdf" (33.6 MB, tagged Defender L316 90/110):** free download at `https://en.landrover-club.net/manual_download.php?id=518` — the download page works in a normal browser but is bot-blocked. Verify on download whether it is the L316-era catalogue.
+4. **Rovers North 2016 Defender Parts Guide (free PDF):** `https://blog.roversnorth.com/pdf-viewer/2016/2016-Defender-Parts-Guide.pdf` — organised by assembly (engine, cooling, suspension, brakes…), but NAS-market oriented (V8/Tdi/Td5-era listings): useful only for carry-over chassis/body assemblies.
+5. **Older official PDF parts catalogues** (section 4 below): freely downloadable official Land Rover exploded-view catalogues, but pre-Puma — carry-over parts only.
+
 ## 4. Older official PDF parts catalogues (fuddymuckers.co.uk mirror)
 
 These pre-date the Puma and are only valid for carry-over chassis/body assemblies — cross-check every number against a L316/VIN-based source:
