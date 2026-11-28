@@ -25,6 +25,8 @@ Openly hosted copies (Land Rover publications, mirrored for preservation):
 
 > **Choose the correct book for your VIN and hand of drive.** A 2011 Defender 110 falls in the VIN 412051 > range: use the 2011 ERL for connector/pin layouts, plus the EWD matching your LHD/RHD build.
 
+**Extraction note (verified):** all three fuddymuckers EWD PDFs (2.4–2.6 MB) are freely downloadable and text-extractable. The 2011 LHD edition (JLR 16 26 21_1E, 10/2011) additionally prints the **wire length in millimetres on every wire** (format `colour,CSA,length`, e.g. `W,4.0D,140`), making it the richest source for harness data. A text mirror at dokumen.tips is bot-blocked — use the PDFs.
+
 ## How to read the circuit diagrams (from the publications' "Using this publication")
 
 **Intended user.** The information is for use only by competent, qualified auto-electricians. Use it with the recommended test equipment and always follow battery disconnection/reconnection information (WSM 414-01).
