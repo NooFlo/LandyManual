@@ -15,6 +15,7 @@ All content is derived exclusively from the official Land Rover workshop documen
 | [04 — Troubleshooting Guide](docs/04-troubleshooting-guide.md) | Symptom → system → WSM Diagnosis and Testing map: engine, fuel, cooling, electrics, clutch/gearbox, transfer case, brakes, steering, axles, HVAC/body |
 | [05 — General Information & Safety](docs/05-general-information-and-safety.md) | Manual conventions, Warnings/Cautions/Notes, workshop practices, T4 diagnostics, genuine parts and torque policy, battery and dynamometer cautions |
 | [06 — References](docs/06-references.md) | LR Workshop links (servicing schedule, manuals), source document mirrors, diagnostic equipment references |
+| [07 — Electrical Wiring](docs/07-electrical-wiring.md) | Official wiring diagram publications (LHD/RHD), wire colour codes, connector/pin notation, circuit section map, ECM/ABS/cluster connector pin functions |
 
 ## Vehicle at a glance
 
