@@ -22,7 +22,7 @@ Legend: ✅ documented · 🔶 indexed/mapped to the official source but detail 
 | Accessory drive, starting, glow plugs | 303-05/06/07 | 01, 03 (guides H, I), 04 | ✅ at guide level |
 | Emission control (EGR) | 303-08 | 01, 04, **11 (torques)** | ✅ specs |
 | Intake/air filtering, charge air cooler | 303-12 | 01, 03 (guide C), **11 (torques)** | ✅ specs |
-| Electronic engine controls (ECM/sensors) | 303-14 | 01, 04, 07 (ECM connectors/pins) | ✅ at wiring level |
+| Electronic engine controls (ECM/sensors) | 303-14 | 01, 04, 07 (ECM connectors/pins), **13 (sensor→PID map, 5-digit DTC cross-reference from all WSM DTC indices)** | ✅ at wiring level |
 | Clutch, MT82 gearbox, transfer case | 308 | 01, 03 (guides F, G), 04, **11 (oil capacities/specs, ratios, full torque tables)** | ✅ specs; 🔶 overhaul procedures in WSM |
 | Four-wheel drive systems/indicators | 308-07B | 01, 04 | 🔶 |
 | Exhaust | 309 | 01, 04, **11 (torques, dimensional specs)** | ✅ specs |
@@ -32,7 +32,7 @@ Legend: ✅ documented · 🔶 indexed/mapped to the official source but detail 
 | Battery, charging, generator | 414 | 03 (guide K), 04, 05, **09-battery-care.md** | ✅ |
 | Audio/nav/antenna/speakers | 415 | 01, 07, **07a (415-00 sheet)**, **07b (audio/aerial connectors)** | ✅ specs/wiring data |
 | Lighting (exterior/interior) | 417 | 01, 04, 07, **07a (417-01/02 sheets)**, **07b (lamp connectors)** | ✅ specs/wiring data |
-| Module communications (CAN, diagnostic socket) | 418-00 | 07, **07a (418-00 circuit sheet)**, **07b (diagnostic socket C0040L pins)** | ✅ specs/wiring data |
+| Module communications (CAN, diagnostic socket) | 418-00 | 07, **07a (418-00 circuit sheet)**, **07b (diagnostic socket C0040L pins)**, **13 (OBD port, pin-out, scan-tool data, DTC cross-reference)** | ✅ specs/wiring data |
 | Anti-theft (active/passive, PATS) | 419 | 01, 04, 07, **07a (419-01 sheets)**, **07b (alarm connectors incl. relay C0731L/R)** | ✅ specs/wiring data |
 | Body closures, trim, seats, glazing | 501-03/05/09/10/11 | 01, 04, **11 (torques, adjustments)** | ✅ specs |
 | Wipers/washers | 501-16 | 01, **08 (part numbers)**, 07 (circuit) | ✅ |

@@ -23,6 +23,7 @@ All content is derived exclusively from the official Land Rover workshop documen
 | [07a — Wiring Circuit Extracts](docs/07a-wiring-circuit-extracts.md) | All 74 circuit sheets of the LHD EWD (JLR 14 46 21_1E): components, fuses/links, grounds, splices, wire colour/CSA per circuit — plus the 2011-edition differences |
 | [07b — Connector Pin-out Tables](docs/07b-connector-pin-tables.md) | Every connector of the 2011 ERL (JLR 16 25 21_1E): 303 connectors, 1,687 wire-chart rows (cavity, terminal part no., CSA, colour, circuit, destination) + circuit-code index |
 | [12 — Water Ingress Rectification](docs/12-water-ingress-rectification.md) | Official Land Rover Water Ingress service manual: hose-test detection technique, sealant specification, leak-path table, all 25 rectification processes |
+| [13 — OBD Port & UltraGauge Setup](docs/13-obd-port-and-ultragauge.md) | Diagnostic (OBD) socket location and pin-out (C0040, EWD 418-00), what data the port carries, the 5-digit DTC cross-reference for generic scan tools, a tailored UltraGauge EM Plus configuration (pages, calibration, WSM-sourced alarm thresholds), and Bluetooth vs wired adapter comparison |
 
 ## Vehicle at a glance
 
