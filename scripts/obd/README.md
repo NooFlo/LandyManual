@@ -19,7 +19,7 @@ capture.py ──► JSONL logs (live PIDs, DTCs) ──► obd_context.py
 ## Hardware
 
 Any ELM327-compatible **USB** adapter works with `capture.py`. Guidance
-(docs/14 has the full comparison):
+(docs/15 has the full comparison):
 
 - A cloned ELM327 v1.5 USB with FT232 chip (~€10–15) is sufficient for
   standard-PID capture; leave any HS/MS-CAN switch on HS — this vehicle

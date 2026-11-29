@@ -32,7 +32,7 @@ Legend: ✅ documented · 🔶 indexed/mapped to the official source but detail 
 | Battery, charging, generator | 414 | 03 (guide K), 04, 05, **09-battery-care.md** | ✅ |
 | Audio/nav/antenna/speakers | 415 | 01, 07, **07a (415-00 sheet)**, **07b (audio/aerial connectors)** | ✅ specs/wiring data |
 | Lighting (exterior/interior) | 417 | 01, 04, 07, **07a (417-01/02 sheets)**, **07b (lamp connectors)** | ✅ specs/wiring data |
-| Module communications (CAN, diagnostic socket) | 418-00 | 07, **07a (418-00 circuit sheet)**, **07b (diagnostic socket C0040L pins)**, **13 (OBD port, pin-out, scan-tool data, DTC cross-reference)**, **14 + scripts/obd (capture pipeline & context join)** | ✅ specs/wiring/data-pipeline |
+| Module communications (CAN, diagnostic socket) | 418-00 | 07, **07a (418-00 circuit sheet)**, **07b (diagnostic socket C0040L pins)**, **13 (OBD port, pin-out, scan-tool data, DTC cross-reference)**, **15 + scripts/obd (capture pipeline & context join)** | ✅ specs/wiring/data-pipeline |
 | Anti-theft (active/passive, PATS) | 419 | 01, 04, 07, **07a (419-01 sheets)**, **07b (alarm connectors incl. relay C0731L/R)** | ✅ specs/wiring data |
 | Body closures, trim, seats, glazing | 501-03/05/09/10/11 | 01, 04, **11 (torques, adjustments)** | ✅ specs |
 | Wipers/washers | 501-16 | 01, **08 (part numbers)**, 07 (circuit) | ✅ |
