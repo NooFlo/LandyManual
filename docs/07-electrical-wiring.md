@@ -5,7 +5,7 @@ Wiring harness, connector and cable-colour information for the Defender 2.4 (Pum
 **Full extracted data now lives in two companion pages (supplied-local-PDF session):**
 
 - **[07a — Wiring circuit extracts](07a-wiring-circuit-extracts.md)** — per-circuit sheets from the LHD EWD (JLR 14 46 21_1E): components, fuses/links, grounds, wire colours, with the 2011-edition differences.
-- **[07b — Connector pin-out tables](07b-connector-pin-tables.md)** — every connector of the 2011 ERL (JLR 16 25 21_1E): all 303 connectors, 1,729 wire-chart rows (cavity, terminal part number, CSA, colour, circuit, destination) plus Service Repair Kits, verified against both printings of each connector page.
+- **[07b — Connector pin-out tables](07b-connector-pin-tables.md)** — every connector of the 2011 ERL (JLR 16 25 21_1E): all 303 connectors, 1,687 wire-chart rows (cavity, terminal part number, CSA, colour, circuit, destination), verified against both printings of each connector page (the per-connector Service Repair Kit tables do not text-extract reliably — read them from the PDF).
 
 ## Official wiring publications
 
