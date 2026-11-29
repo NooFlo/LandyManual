@@ -7,8 +7,64 @@ This document closes **Gap 7** of the coverage audit: the dedicated overhaul dep
 * All values are reproduced **verbatim** — metric and imperial as printed, torque stages exactly as specified. Nothing is converted, rounded or supplied from memory.
 * Every numbered step is reproduced **complete**; the many illustrations in the WSM are graphics and cannot be reproduced as text, so callouts like *Remove the 5 bolts* refer to the figures on the cited WSM page.
 * **Special tools** are listed with their Land Rover tool numbers (e.g. locking tool 308-701, gear selector setting tool 308-561). Many steps cannot be performed correctly without them.
-* Spots where the text extraction of the WSM is illegible or ambiguous are flagged **in place** as "(illegible in source)" or "(printed as such in source)" rather than guessed.
-* A small number of source discrepancies (a value printed differently in a procedure and in the Specification table) are transcribed as printed and flagged where they occur — where two values exist, the Specification block is normally authoritative.
+* Spots where the text extraction of the WSM is illegible or ambiguous are flagged **in place** as "(illegible in source)" or "(printed as such in source)" rather than guessed — each one is shown as an image extract from the source PDF in [Flagged source spots — extracts](#flagged-source-spots--extracts) below.
+* A small number of source discrepancies (a value printed differently in a procedure and in the Specification table) are transcribed as printed and flagged where they occur — where two values exist, the Specification block is normally authoritative. These are also shown in [Flagged source spots — extracts](#flagged-source-spots--extracts).
+
+## <a id="flagged-source-spots--extracts"></a>Flagged source spots — extracts
+
+Every spot flagged in this document — illegible or ambiguous text, missing step descriptions, and procedure-vs-Specification discrepancies — is shown below as an image cropped directly from the source PDF (`land-rover-defender-2007-workshop-manual-wsm-8935.pdf`, rendered at 200 dpi), so the exact original can be inspected. Page numbers are the manual's printed "N of 1212"; the PDF carries one cover page, so printed page N is PDF page N+1.
+
+### <a id="spot-unf-unc"></a>Generic torque table, UNF/UNC row with missing size — WSM p. 732
+
+The generic fastener torque table in the LT230 Specification lists a UNF/UNC row whose size prints as **"!"** in the text layer, between "7/16 — 80 Nm (60 lbf-ft)" and "5/8 — 135 Nm (100 lbf-ft)". By position the size is **1/2** (the only standard UNF size between 7/16″ and 5/8″); the torque values **90 Nm / 65 lbf-ft** are intact. Transcribed in this document as "(illegible in source; by position likely 1/2)".
+
+Note on the extract: on this one page the source PDF's embedded font subset is itself defective — the table's numerals and fraction glyphs fail to rasterise in every renderer tested (poppler `pdftoppm`/`pdftocairo`, macOS CoreGraphics), which is why the table body appears faint/garbled in the image while the surrounding text renders normally. The broken fraction glyph on this page is the same defect that produces the "!" in the text layer:
+
+![WSM p. 732 extract — UNF/UNC torque table](14-source-extracts/p732-lt230-unf-unc-torque-row.png)
+
+*Text layer (pdftotext) of the affected rows: `7/16 … 80 60` · `! … 90 65` · `5/8 … 135 100`.*
+
+### <a id="spot-fork-finger"></a>"Differential lock selector fork finger width 7.92 to 7.9 mm" — WSM p. 731
+
+Printed as such in the source (the imperial column reads 0.311 to 0.313 in, which implies 7.92–7.97 mm). Transcribed verbatim with "(printed as such in source)":
+
+![WSM p. 731 extract — selector data table](14-source-extracts/p731-lt230-fork-finger-width.png)
+
+### <a id="spot-diff-shim"></a>"Differential shim thicknesses available" — no values printed — WSM p. 731
+
+The row carries no values; only the "In increments of 0.05 mm (0.002 in)" row below it carries data. Transcribed as "(no values printed in source)":
+
+![WSM p. 731 extract — shim thickness rows](14-source-extracts/p731-lt230-diff-shim-thicknesses.png)
+
+### <a id="spot-backoff"></a>Rear output shaft seal installation — parking-brake adjuster "back off 1 ! turns" — WSM p. 765
+
+Step 6 of the installation sequence prints as "Tighten adjuster bolt to 25 Nm (18 lbf.ft) then back off 1 **!** turns." — the fraction glyph is missing from the page's font subset (the surrounding text renders normally). By context the adjuster backs off **1½ turns** (single full turn would be written "1 turn"; the fraction glyph would be "½"). Transcribed as "(illegible in source; likely 1 1/2 turns)":
+
+![WSM p. 765 extract — adjuster back-off step](14-source-extracts/p765-lt230-rear-seal-adjuster-backoff.png)
+
+### <a id="spot-mt82-38-39"></a>MT82 installation steps 38–39 — no description text — WSM p. 723
+
+Steps 38 and 39 print with only "Tighten to 30 Nm (22 lb.ft)." and no descriptive text (the page's illustration E901487 shows the mounting components). By content they correspond to the transmission mount fasteners — the §308-03 torque table lists the LH/RH transmission mount nuts at 30 Nm (22 lb.ft) — but the manual does not say so; treat that attribution as inference, not source:
+
+![WSM p. 723 extract — MT82 installation steps 38–39](14-source-extracts/p723-mt82-install-steps-38-39.png)
+
+### <a id="spot-mt82-earth"></a>MT82 installation step 24 — RH earth-cable bolt: 12 Nm in the procedure vs 9 Nm in the torque table — WSM p. 714
+
+The procedure prints "Tighten the nut to 12 Nm (9 lb.ft)" for the RH transfer-gearbox earth-cable bolt, while the §308-03 torque table (p. 645) lists "RH earth cables to the transfer case bolt — 9 Nm (7 lb-ft)". Both values transcribed as printed. The Specification block is normally authoritative:
+
+![WSM p. 714 extract — MT82 installation step 24](14-source-extracts/p714-mt82-install-step-24-earth-bolt.png)
+
+### <a id="spot-front-seal-45"></a>LT230 front output shaft seal installation step 3 — driveshaft nuts: 45 Nm in the procedure vs 47 Nm in the Specification — WSM p. 753
+
+The procedure prints "Install new nuts. Tighten to 45 Nm (33 lb.ft)" for the front driveshaft-to-flange nuts, while the §308-07A torque table (p. 731) lists "Transfer case front drive flange to drive shaft — 47 Nm". Both values transcribed as printed; the Specification block is normally authoritative:
+
+![WSM p. 753 extract — front output shaft seal step 3](14-source-extracts/p753-lt230-front-seal-step-3.png)
+
+### <a id="spot-lt230-13-14"></a>LT230 installation steps 13–14 — no description text — WSM p. 776
+
+Steps 13 and 14 print with only their torque lines ("Tighten to 12 Nm (9 lb.ft)." / "Tighten to 45 Nm (33 lb.ft).") and no descriptive text (the page's illustrations E88195/E88196 show the fasteners). Transcribed with "(No descriptive step text printed in source.)":
+
+![WSM p. 776 extract — LT230 installation steps 13–14](14-source-extracts/p776-lt230-install-steps-13-14.png)
 
 **Safety**
 
@@ -918,7 +974,7 @@ Materials:
 23. Reposition and secure the high-low detection switch electrical connector onto the transfer gearbox.
     - Secure the electrical connector to the bracket.
 24. Install the RH transfer gearbox earth cables securing bolt.
-    - Tighten to 12 Nm.
+    - Tighten to 12 Nm. *(the torque table lists this bolt at 9 Nm — both printed as such, [source extract](#spot-mt82-earth))*
 25. Install the LH transfer gearbox earth cable securing nut.
     - Tighten to 45 Nm.
 26. Connect the electronic speedometer electrical connector to the transfer gearbox.
@@ -950,8 +1006,8 @@ Materials:
 36. Install the turbocharger heat shield.
     - Tighten to 10 Nm.
 37. Close the bonnet.
-38. Tighten to 30 Nm (22 lb.ft). *(step text with no description in source)*
-39. Tighten to 30 Nm (22 lb.ft). *(step text with no description in source)*
+38. Tighten to 30 Nm (22 lb.ft). *(step text with no description in source — [source extract](#spot-mt82-38-39))*
+39. Tighten to 30 Nm (22 lb.ft). *(step text with no description in source — [source extract](#spot-mt82-38-39))*
 40. Install the front driveshaft. *Refer to WSM: Front Driveshaft (205-01 Driveshaft, Removal and Installation).*
 41. 
    > **NOTE:** Left-hand side shown, right-hand side similar.
@@ -1028,7 +1084,7 @@ This part is a faithful conversion of Workshop Manual WSM-8935 §308-07A "Transf
 | High/low selector hub groove width | 7.5 to 7.6 mm | 0.295 to 0.30 in |
 | Differential lock selector finger width | 15.90 to 15.95 mm | 0.625 to 0.627 in |
 | Differential lock selector shaft groove width | 16.0 to 16.1 mm | 0.63 to 0.64 in |
-| Differential lock selector fork finger width | 7.92 to 7.9 mm (printed as such in source) | 0.311 to 0.313 in |
+| Differential lock selector fork finger width | 7.92 to 7.9 mm ([printed as such in source — source extract](#spot-fork-finger)) | 0.311 to 0.313 in |
 | Differential lock selector spring free length | 84.58 mm | 3.33 in |
 | Dog clutch selector fork groove width | 8.05 to 8.20 mm | 0.32 to 0.33 in |
 | Differential front and rear half carrier gears load to turn: | | |
@@ -1045,7 +1101,7 @@ This part is a faithful conversion of Workshop Manual WSM-8935 §308-07A "Transf
 | Mainshaft input gear bearing shim thicknesses | 3.15 to 4.00 mm | 0.12 to 0.16 in |
 | In increments of: | 0.05 mm | 0.002 in |
 | Differential bearing pre-load | 0.05 mm | 0.002 in |
-| Differential shim thicknesses available | (no values printed in source) | |
+| Differential shim thicknesses available | (no values printed in source — [source extract](#spot-diff-shim)) | |
 | In increments of | 0.05 mm | 0.002 in |
 | Transfer case gear train torque to turn | 3.4 Nm max | 30 lbf.in max |
 
@@ -1093,7 +1149,7 @@ This part is a faithful conversion of Workshop Manual WSM-8935 §308-07A "Transf
 | 5/16 | 25 | 18 |
 | 3/8 | 40 | 30 |
 | 7/16 | 80 | 60 |
-| ! (illegible in source; by position likely 1/2) | 90 | 65 |
+| ! ([illegible in source; by position likely 1/2 — source extract](#spot-unf-unc)) | 90 | 65 |
 | 5/8 | 135 | 100 |
 
 The table above provided torque values for screws and bolts not previously specified.
@@ -1524,7 +1580,7 @@ Special Tool(s):
    Install a new nut and tighten to 162 Nm (120 lb.ft).
 3. > NOTE: Install new nuts.
 
-   Tighten to 45 Nm (33 lb.ft).
+   Tighten to 45 Nm (33 lb.ft). *(the Specification table lists the front drive flange to driveshaft at 47 Nm — both printed as such, [source extract](#spot-front-seal-45))*
 
    Align the position of the driveshaft in relation to the drive pinion flange.
 4. Fill the transfer case. *Refer to WSM: Transfer Case Draining and Filling (308-07A Transfer Case - 2.4L Duratorq-TDCi HPCR (103kW/140PS) - Puma, General Procedures)*.
@@ -1689,7 +1745,7 @@ Special Tool(s):
 3. Position drive flange, instal new felt and steel washers.
 4. Position LRT-51-003, instal and tighten new drive flange nut to 148 Nm (109 lbf.ft).
 5. Position brake drum and tighten screw.
-6. Tighten adjuster bolt to 25 Nm (18 lbf.ft) then back off 1 ! turns (illegible in source; likely 1 1/2 turns).
+6. Tighten adjuster bolt to 25 Nm (18 lbf.ft) then back off 1 ! turns ([illegible in source; likely 1 1/2 turns — source extract](#spot-backoff)).
 7. Check that brake drum is free to rotate.
 8. Install drive shaft. *Refer to WSM: Rear Driveshaft (205-01 Driveshaft, Removal and Installation)*.
 9. Top-up transfer case oil. *Refer to WSM: Transfer Case Draining and Filling (308-07A Transfer Case - 2.4L Duratorq-TDCi HPCR (103kW/140PS) - Puma, General Procedures)*.
@@ -1838,8 +1894,8 @@ Materials:
     Install new sealing washers.
 
     Tighten the bolt to 15 Nm (11 lb.ft).
-13. Tighten to 12 Nm (9 lb.ft). (No descriptive step text printed in source.)
-14. Tighten to 45 Nm (33 lb.ft). (No descriptive step text printed in source.)
+13. Tighten to 12 Nm (9 lb.ft). (No descriptive step text printed in source — [source extract](#spot-lt230-13-14).)
+14. Tighten to 45 Nm (33 lb.ft). (No descriptive step text printed in source — [source extract](#spot-lt230-13-14).)
 15. Connect the electronic speedometer electrical connector to the transfer case.
 16. > NOTE: Remove and discard the tie strap.
 
