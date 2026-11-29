@@ -123,7 +123,7 @@ Note: the engine is a common-rail (HPCR) diesel — follow high-pressure fuel ca
 
 ## Water leaks into the cabin — WSM 501-25C procedure
 
-The full WSM 501-25C *Body Repairs — Water Leaks* diagnosis (pp. 1182–1183 of 1212) is extracted below.
+The full WSM 501-25C *Body Repairs — Water Leaks* diagnosis (pp. 1182–1183 of 1212) is extracted below. The dedicated **Water Ingress Rectification service manual** (official Land Rover publication, 25 leak-path rectification processes with sealant specifications) is extracted in full in [12-water-ingress-rectification.md](12-water-ingress-rectification.md) — use its leak-path table to go from "general leak area" to the exact rectification process.
 
 **Approach:** sealing charts in 501-25B *Corrosion Protection* show the bodyshell areas most likely to be affected by accident damage and water leaks. Never conclude from visual evidence alone — a wet footwell does not mean the windscreen seal is at fault; the source is often elsewhere.
 

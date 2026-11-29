@@ -9,7 +9,7 @@ This document hands the project to a local session whose goal is to close every 
 - **Honesty rule (hard):** never invent a torque value, capacity, pin assignment or part number. If it can't be extracted, write "refer to WSM section X Specification" and say so in the doc. Every extracted fact should be traceable to a publication.
 - **Repo:** `NooFlo/LandyManual`, GitHub delivery via existing draft **PR #1** on branch `vibe/defender-24-tdi-docs-382c66`. Continue committing and pushing to that same branch (update the PR in place; never delete the branch). `gh` CLI is authenticated. No PR template in the repo.
 
-## 2. Current state (14 docs)
+## 2. Current state (17 docs)
 
 | File | Content |
 |---|---|
@@ -26,8 +26,13 @@ This document hands the project to a local session whose goal is to close every 
 | docs/09-battery-care.md | Battery Care Manual (JLR 13 65 10_1E) full extraction |
 | docs/10-coverage-audit.md | System coverage map + the gap list (target of this session) |
 | docs/11-torques-and-capacities.md | **NEW (gap-closure session):** every WSM-8935 Specification block — torque tables with staged sequences, fluid capacities/specifications, wear limits, page-cited |
+| docs/07a-wiring-circuit-extracts.md | **NEW (gap-2 session):** all 74 circuit sheets of the LHD EWD 2009 + 2011-edition differences |
+| docs/07b-connector-pin-tables.md | **NEW (gap-2 session):** all 303 ERL connectors, 1,687 pin-out rows, circuit-code index; cross-verified between both printings of every page |
+| docs/12-water-ingress-rectification.md | **NEW (gap-2 session):** the dedicated Water Ingress service manual (OCR'd), 25 rectification processes |
 
-**Gap-closure session update:** the complete WSM-8935 PDF (80 MB, 1212 pages) was supplied locally and text-extracted. Gap 1 is CLOSED (docs/11); the WSM 501-25C water-leak diagnosis (Gap 6) is extracted into docs/04; WSM 100-02 jacking/lifting/recovery is extracted into docs/05. Gaps 2 (EWD pin tables) and 5 (Owner's Handbook data) remain blocked: fuddymuckers.co.uk refuses automated access from this environment — supply those PDFs locally to close them.
+**Gap-closure session update:** the complete WSM-8935 PDF (80 MB, 1212 pages) was supplied locally and text-extracted. Gap 1 is CLOSED (docs/11); the WSM 501-25C water-leak diagnosis (Gap 6) is extracted into docs/04; WSM 100-02 jacking/lifting/recovery is extracted into docs/05.
+
+**Gap-2 session update:** the two LHD EWDs and the 2011 ERL were supplied locally. Gap 2 is CLOSED (docs/07a + 07b, independent verification applied); Gap 6 is now fully closed with the dedicated Water Ingress manual (docs/12, OCR'd from the scanned copy). Remaining blocked: Gap 3 (exploded parts drawings — JLR Classic Parts remains the source; no parts-catalogue PDF supplied), Gap 4 (remaining parts tables — QuickFinder/Rimmer PDF still remote-blocked), Gap 5 (Owner's Handbook — supply the PDF locally to close). The RHD EWD is also still remote-blocked (LHD used here).
 | docs/.vibe tool-results | (if present) OCR/extraction working data — do not commit |
 
 ## 3. Master source list (verified reachable, with extraction behaviour)

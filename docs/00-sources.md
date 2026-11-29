@@ -27,6 +27,19 @@ Publicly readable text mirrors of this manual (used for initial extraction):
 
 **Primary extraction source (local):** the complete PDF was supplied locally as `land-rover-defender-2007-workshop-manual-wsm-8935.pdf` (80 MB, 1212 pages, text-extractable with `pdftotext -layout`). All torque, capacity and specification data in 11-torques-and-capacities.md, the water-leak diagnosis in 04, and the jacking/lifting/recovery data in 05 were transcribed from this copy, with page citations ("p. N of 1212") throughout.
 
+## 1a. Wiring publications (supplied locally)
+
+The following official publications were also supplied as local PDFs and fully extracted:
+
+| Publication | Part No. | Local file | Extracted into |
+|---|---|---|---|
+| Defender Electrical Reference Library (1a), VIN 412051 > | JLR 16 25 21_1E (2011) | `DEF_JLR-16-25-21-1E-2011_Defender_VIN_412051_On_Electrical_Reference_Library_1a.pdf` (53 MB) | 07b-connector-pin-tables.md — all 303 connectors, 1,729 wire rows |
+| Defender Electrical Wiring Diagrams (LHD), VIN 760595 > | JLR 14 46 21_1E (03 2009) | `DEF_JLR-14-46-21-1E-200903__Electrical_Wiring_Diagrams_LHD_VIN_760595_on_1M.pdf` | 07a-wiring-circuit-extracts.md — per-circuit sheet extracts |
+| Defender Electrical Wiring Diagrams (LHD), VIN 412051 > | JLR 16 26 21_1E (10/2011) | `DEF_JLR-16-26-21-1E-2011_Defender_Electric_Wiring_Diagrams_LHD_VIN_412051_On.pdf` | 07a — differences section vs the 2009 edition |
+| Defender Water Ingress Rectification manual ("Service Rectification Processes") | — (scanned service manual) | `ilide.info-water-ingress-manual-*.pdf` (image-only; OCR'd with tesseract) | 12-water-ingress-rectification.md — curated OCR; illustrations are images in the source |
+
+Extraction/verification method for the ERL: text-extracted with `pdftotext -layout`; every connector is printed twice in the publication and both printings were parsed independently and cross-checked (all 303 matched exactly). See the method note in 07b.
+
 ## 2. Defender (2.4D) Maintenance Check Sheet
 
 - **Title:** DEFENDER (2.4D) (ALL MODELS FROM 07MY ON) MAINTENANCE CHECK SHEET

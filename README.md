@@ -20,6 +20,9 @@ All content is derived exclusively from the official Land Rover workshop documen
 | [09 — Battery Care](docs/09-battery-care.md) | Official Battery Care Manual content: lead-calcium battery, OCV thresholds, charging system test, quiescent drain testing (<21 mA / 30 min) |
 | [10 — Coverage Audit](docs/10-coverage-audit.md) | System-by-system coverage map and remaining gaps with the plan to close them |
 | [11 — Torques and Capacities](docs/11-torques-and-capacities.md) | Every Specification-block value from the WSM: torque wrench settings (with staged sequences), fluid capacities and specifications (coolant, MT82, transfer case, diffs, fuel tanks, A/C), wear limits — page-cited to WSM-8935 |
+| [07a — Wiring Circuit Extracts](docs/07a-wiring-circuit-extracts.md) | All 74 circuit sheets of the LHD EWD (JLR 14 46 21_1E): components, fuses/links, grounds, splices, wire colour/CSA per circuit — plus the 2011-edition differences |
+| [07b — Connector Pin-out Tables](docs/07b-connector-pin-tables.md) | Every connector of the 2011 ERL (JLR 16 25 21_1E): 303 connectors, 1,687 wire-chart rows (cavity, terminal part no., CSA, colour, circuit, destination) + circuit-code index |
+| [12 — Water Ingress Rectification](docs/12-water-ingress-rectification.md) | Official Land Rover Water Ingress service manual: hose-test detection technique, sealant specification, leak-path table, all 25 rectification processes |
 
 ## Vehicle at a glance
 
