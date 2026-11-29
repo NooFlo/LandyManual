@@ -30,28 +30,28 @@ Legend: ✅ documented · 🔶 indexed/mapped to the official source but detail 
 | HVAC / A/C | 412 | 01, 04, 07 (circuits), **11 (refrigerant/oil capacities, performance data)** | ✅ specs |
 | Instruments, horn, clock | 413 | 01, 04, 07 (cluster pins), **11 (torques, gauge data)** | ✅ specs |
 | Battery, charging, generator | 414 | 03 (guide K), 04, 05, **09-battery-care.md** | ✅ |
-| Audio/nav/antenna/speakers | 415 | 01, 07 (415-00 circuit) | 🔶 |
-| Lighting (exterior/interior) | 417 | 01, 04, 07 (417 circuits incl. trailer socket) | 🔶 |
-| Module communications (CAN, diagnostic socket) | 418-00 | 07 (418-00 circuit) | 🔶 |
-| Anti-theft (active/passive, PATS) | 419 | 01, 04, 07 | 🔶 |
+| Audio/nav/antenna/speakers | 415 | 01, 07, **07a (415-00 sheet)**, **07b (audio/aerial connectors)** | ✅ specs/wiring data |
+| Lighting (exterior/interior) | 417 | 01, 04, 07, **07a (417-01/02 sheets)**, **07b (lamp connectors)** | ✅ specs/wiring data |
+| Module communications (CAN, diagnostic socket) | 418-00 | 07, **07a (418-00 circuit sheet)**, **07b (diagnostic socket C0040L pins)** | ✅ specs/wiring data |
+| Anti-theft (active/passive, PATS) | 419 | 01, 04, 07, **07a (419-01 sheets)**, **07b (alarm connectors incl. relay C0731L/R)** | ✅ specs/wiring data |
 | Body closures, trim, seats, glazing | 501-03/05/09/10/11 | 01, 04, **11 (torques, adjustments)** | ✅ specs |
 | Wipers/washers | 501-16 | 01, **08 (part numbers)**, 07 (circuit) | ✅ |
 | Instrument panel/console | 501-12 | 01 | 🔶 |
 | Locks/latches/entry | 501-14 | 01, 04 | 🔶 |
 | Safety belts | 501-20 | 01, **11 (torque table)** | ✅ specs |
 | Body repairs, corrosion, water leaks, panels | 501-25–30 | 01, **04 (full 501-25C water-leak diagnosis)**, **11 (alignment dimensions, panel tolerances)** | ✅ water-leak diagnosis + body specs; 🔶 remaining repair procedures in WSM |
-| Wiring harnesses/connectors/colours | — (separate pubs) | 07-electrical-wiring.md | ✅ (notation, colour codes, key pins; full pin-tables in EWD PDFs) |
+| Wiring harnesses/connectors/colours | — (separate pubs) | 07-electrical-wiring.md, **07a (EWD circuit extracts)**, **07b (full ERL pin-out tables)** | ✅ |
 | Parts/assemblies with part numbers | — (parts catalogue) | 08-parts-catalogues.md | ✅ framework + first assemblies; 🔶 remaining assemblies |
 | Battery care/drains | — (JLR 13 65 10_1E) | 09-battery-care.md | ✅ |
 
 ## Remaining gaps (with the plan for each)
 
 1. **Torque wrench settings & fluid capacities** — ✅ **CLOSED.** The complete WSM-8935 PDF was supplied locally and every Specification block (torque tables with staged sequences, fluid capacities and specifications, wear limits) is extracted into [11-torques-and-capacities.md](11-torques-and-capacities.md), page-cited. The WSM states no engine oil fill quantity anywhere (fill to dipstick); that figure remains Owner's Handbook data (see gap 5).
-2. **Full wire colour↔pin↔circuit tables** (🔶). The LHD/RHD EWD PDFs are extractable, but each fetch returns only the first ~25 pages. **Fix:** targeted follow-ups per circuit on request (e.g. "lighting", "engine controls"), or supply the PDFs for full extraction.
+2. **Full wire colour↔pin↔circuit tables** — ✅ **CLOSED.** The EWD and ERL PDFs were supplied locally and fully extracted: **07a-wiring-circuit-extracts.md** (all 74 circuit sheets of the LHD EWD JLR 14 46 21_1E with components, fuses/links, grounds, wire colours; plus the 2011-edition differences) and **07b-connector-pin-tables.md** (all 303 ERL connectors, 1,687 pin-out rows — cavity, terminal part number, CSA, colour, circuit, destination — cross-verified between both printings of every ERL page, plus the 72-entry circuit-code index). Limits noted honestly: circuit connectivity is graphic (read the diagrams); 6 index-listed connectors are image-only; per-connector repair-kit tables do not text-extract reliably.
 3. **Exploded-view drawings** (🔶). The drawings are images in JLR Classic Parts (L316) / Microcat — catalogued and linked in 08, but not reproducible as text. Every assembly's callout IDs and part numbers are reachable there.
 4. **Parts tables for the remaining assemblies** (brakes, suspension, steering, clutch, transmission, cooling, HVAC, engine internals) — 🔶. The QuickFinder PDF extraction limit currently reaches the wipers/washers section. Targeted continuation possible.
 5. **Owner-level technical data** — engine power/torque figures, weights, dimensions, fuse specification chart, bulb chart (❌). These are in the Owner's Handbook (LRL 10 02 51 801) chapters "Technical specifications" (pp. 94, 116, 126–128) and "Fuse specification chart" (p. 118). The handbook host (fuddymuckers.co.uk) blocked automated access from this session; the handbook PDF would need to be supplied locally, as the WSM was. Note: the WSM itself contains no engine oil fill quantity and no fuse/bulb charts.
-6. **Water ingress manual** (❌ remote copy blocked) — ✅ **superseded:** the full WSM 501-25C *Body Repairs — Water Leaks* diagnosis procedure (tools, zone sequence, lowest-point-first testing, rectification) is now extracted into [04-troubleshooting-guide.md](04-troubleshooting-guide.md), transcribed from the local WSM PDF (pp. 1182–1183).
+6. **Water ingress manual** — ✅ **CLOSED.** A scanned copy was supplied locally and OCR'd: the full **Water Ingress Rectification service manual** (hose-test technique, sealant specification, leak-path table, all 25 rectification processes) is extracted into [12-water-ingress-rectification.md](12-water-ingress-rectification.md). The WSM 501-25C diagnosis procedure remains in [04-troubleshooting-guide.md](04-troubleshooting-guide.md).
 7. **Dedicated MT82/LT230 overhaul depth** (🔶) — the WSM covers MT82 R&I, in-vehicle repair and full disassembly/assembly incl. synchronizers (308-03) and the LT230 transfer case (308-07A), now with full oil capacities, ratios and torque tables in 11. The full overhaul procedures remain in the (locally available) WSM PDF; a dedicated Ford/Getrag MT82 overhaul document would be outside Land Rover workshop documentation.
 8. **Accessories fitting instructions** — out of scope of the workshop documentation for this vehicle (official accessory fitment data lives with JLR Classic Parts).
 
@@ -60,8 +60,8 @@ Legend: ✅ documented · 🔶 indexed/mapped to the official source but detail 
 | Document | Size | Status |
 |---|---|---|
 | Workshop Manual WSM-8935 full PDF | 80 MB | ✅ supplied locally; Specification blocks fully extracted → docs/11 (remote copy at fuddymuckers blocked to automated access) |
-| 2011 ERL JLR 16 25 21_1E | 53 MB | exceeds extraction limit |
-| LHD/RHD EWD PDFs | 2.4–2.6 MB | partially extracted (first ~25 pages each) |
+| 2011 ERL JLR 16 25 21_1E | 53 MB | ✅ supplied locally; all 303 connector pin-out tables extracted and cross-verified → 07b |
+| LHD/RHD EWD PDFs | 2.4–2.6 MB | LHD 2009 + 2011 supplied locally; 2009 fully extracted → 07a (RHD still remote-blocked; supply for RHD-specific circuits) |
 | Owner's Handbook LRL 10 02 51 801 | 7.2 MB | ❌ host blocked automated access this session; TOC + first chapters only (earlier session). Supply the PDF locally to close gap 5 |
 | Battery Care Manual JLR 13 65 10_1E | 191 KB | fully extracted → docs/09 |
 | Rimmer QuickFinder Defender 2007-on | PDF | first ~25 pages extracted → docs/08 |
