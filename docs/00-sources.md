@@ -25,7 +25,7 @@ Publicly readable text mirrors of this manual (used for initial extraction):
 - [scribd.com — Land Rover 2010.06 Defender MY07 Workshop Manual Complete](https://www.scribd.com/document/657993030/Land-Rover-2010-06-Defender-My07-Workshop-Manual-Complete)
 - [fuddymuckers.co.uk — DEF_MY12_Workshop_Manual.pdf (68 MB full copy)](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_MY12_Workshop_Manual.pdf) — blocked to automated fetch; use a browser
 
-**Primary extraction source (local):** the complete PDF was supplied locally as `land-rover-defender-2007-workshop-manual-wsm-8935.pdf` (80 MB, 1212 pages, text-extractable with `pdftotext -layout`). All torque, capacity and specification data in 11-torques-and-capacities.md, the water-leak diagnosis in 04, and the jacking/lifting/recovery data in 05 were transcribed from this copy, with page citations ("p. N of 1212") throughout.
+**Primary extraction source (local):** the complete PDF was supplied locally as `land-rover-defender-2007-workshop-manual-wsm-8935.pdf` (80 MB, 1212 pages, text-extractable with `pdftotext -layout`). All torque, capacity and specification data in 11-torques-and-capacities.md, the water-leak diagnosis in 04, the jacking/lifting/recovery data in 05, and the complete MT82/LT230 overhaul procedures in 14-mt82-lt230-overhaul.md (WSM-8935 §308-03 pp. 644–730 and §308-07A pp. 730–778) were transcribed from this copy, with page citations ("p. N of 1212") throughout.
 
 ## 1a. Wiring publications (supplied locally)
 
