@@ -1,0 +1,19 @@
+# PIDs to capture from the Defender 110 2.4 TDI (Puma) — python-OBD command names.
+# Lines starting with # are comments. capture.py skips any the vehicle does not
+# support (check with:  python3 capture.py --supported).
+# Expected availability per docs/13-obd-port-and-ultragauge.md section 2.2.
+
+RPM                      # engine speed (CKP sensor) — WSM 303-14
+SPEED                    # vehicle speed (ECM speed signal) — WSM 303-14
+COOLANT_TEMP             # cylinder head / coolant temperature — WSM 303-14 (expect degC)
+INTAKE_PRESSURE          # MAPT sensor boost/manifold pressure — WSM 303-14
+INTAKE_TEMP              # intake air temperature (MAPT / charge-air temp) — WSM 303-14
+MAF                      # mass air flow sensor — WSM 303-14
+THROTTLE_POS             # accelerator pedal position (APP) — WSM 303-14
+BAROMETRIC_PRESSURE      # barometric pressure (via ECM) — WSM 303-14
+TIMING_ADVANCE           # injection timing advance — WSM 303-14
+ENGINE_LOAD              # calculated engine load
+FUEL_RAIL_PRESSURE       # fuel rail pressure sensor — availability to verify on the vehicle
+COMMANDED_EGR            # EGR commanded flow — availability to verify on the vehicle
+CONTROL_MODULE_VOLTAGE   # system voltage at the ECM (pin 16 feed)
+FUEL_LEVEL               # fuel level input — availability to verify on the vehicle
