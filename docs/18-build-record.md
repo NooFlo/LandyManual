@@ -60,6 +60,16 @@ This car is LHD, so it may never have been UK-registered; if it has a UK registr
 
 Land Rover dealer (and many independent specialists) parts systems are **Microcat-based with a VIN lookup**: keying in `SALLDHMS8AA790935` pulls the exact as-designed parts configuration for this chassis, which reveals several "options" indirectly (A/C condenser/drier presence, central locking kit, towbar & trailer electrics, radio kit, heated screen elements, alarm kit…). No public self-service URL — ask a dealer parts department or specialist with a Microcat seat. The same VIN lookup is the correct way to resolve part-number change points (see [08-parts-catalogues.md](08-parts-catalogues.md)). The official online catalogue, [JLR Classic Parts (Defender 2007–2016 L316)](https://parts.jaguarlandroverclassic.com/parts/index/hierarchy/id/10/brand/land-rover/), is VIN/market-naive but browses the same drawings. **JLR TOPIx** ([topix.jlrext.com](https://topix.jlrext.com/)) keys workshop manuals, wiring diagrams and bulletins to the VIN for registered/subscription users — technical documentation, not an options record.
 
+### 3.5 Build-date estimation — lrworkshop VIN decoder (owner-supplied source)
+
+lrworkshop.com's VIN decoder includes a **build-date estimation tool** that applies to Defenders built in Solihull from 1999 — **this car qualifies** (2010 MY, Solihull, plant code A). Content below is from the lrworkshop build-date page as supplied by the vehicle owner (the site itself is Cloudflare-blocked to automated access):
+
+- **How it works:** Defender VIN serials increment sequentially and production volumes were steady, so an estimated build date is mapped forwards/backwards from VINs with **confirmed** build dates. The decoder shows the estimate **with a ± days range** (95% of estimates fall within the stated range; typically within one month). Estimates assume Mon–Fri production; factory shutdown periods are not exactly known, so an estimate can land on a non-production day.
+- **Data quality:** the tool needs ~10 confirmed build dates per production year for good accuracy; owners who know their exact build date can submit it (with the last 6 VIN digits) to improve the dataset.
+- **Use it for this car:** open https://www.lrworkshop.com/vin-decoder/SALLDHMS8AA790935 in a normal browser — the decode plus the build-date estimate (± days) is shown directly. This is the fastest approximation available without ordering the Heritage Certificate.
+- **National customer-care route (documented example, Feb 2021):** an owner obtained the **exact build date plus a copy of the original build sheet** by phoning Land Rover customer care in **Australia — 1800 312 828, option 2** — giving only the last 6 VIN digits, year and model. A national JLR customer-care line for the car's delivery market may do the same; worth asking before paying for a certificate.
+- **Why the build date matters (lrworkshop's guidance):** a car's "year" is often its **first registration date**, not its build date — a Defender can be months to over a year older than its registration suggests (e.g. ROW-spec cars stored before sale). For this LHD EU4 car, the build date pins down whether late-2009 or 2010 running changes apply — and it settles which EWD edition printing (2009 vs 2011) the harness most likely follows (see [16-vehicle-identity.md](16-vehicle-identity.md) §3).
+
 ## 4. On-car fallback — physical build/date codes
 
 VIN locations (per [08-parts-catalogues.md](08-parts-catalogues.md) §2): (1) stamped on the **RH side of the chassis, toward the rear of the front lashing eye**; (2) etched at the **bottom of the windscreen glass, RH side, visible externally**; (3) the **plate on the brake pedal box** in the engine compartment.
@@ -72,13 +82,14 @@ What is on the pedal-box vehicle identification plate (Defender 2007–2016):
 
 **Paint colour code** — on classic Defenders the paint code is stamped on the metal plate with the chassis number (pedal-box plate) — but for many colours nothing is stamped there; Puma-era owners also report a paint/option tag on the battery box in the cab. *(Owner-reported, forum-sourced — check both on this car.)* If found, match the code against [lrworkshop's Defender paint colours list](https://defender.lrworkshop.com/paint-colours) (Solihull colours from 1998 MY on) or the dealer paint charts.
 
-**Build date** — the Defender has no stamped build-date plate. Approximate the build window from model-year code A (2010 MY) plus component date stamps on the car (seat-belt label date, glass date stamps, tyre DOT week where original), and let the Heritage Certificate (§3.1) confirm the exact date.
+**Build date** — the Defender has no stamped build-date plate. Fastest approximation: the lrworkshop build-date estimator (§3.5) for this VIN. Cross-check with model-year code A (2010 MY) and component date stamps on the car (seat-belt label date, glass date stamps, tyre DOT week where original), and let the Heritage Certificate (§3.1) confirm the exact date.
 
 ## 5. Link table
 
 | Purpose | Link / contact |
 |---|---|
-| VIN decode, this car (manual lookup — bot-blocked, open in a normal browser) | https://www.lrworkshop.com/vin-decoder/SALLDHMS8AA790935 |
+| VIN decode + build-date estimate, this car (manual lookup — bot-blocked, open in a normal browser) | https://www.lrworkshop.com/vin-decoder/SALLDHMS8AA790935 |
+| National LR customer care (build sheet example: LR Australia, Feb 2021) | Australia: 1800 312 828, option 2 — last 6 VIN digits + year/model |
 | Defender paint colour codes by name | https://defender.lrworkshop.com/paint-colours |
 | Heritage Certificate (official factory record) | https://www.britishmotormuseum.co.uk/archive/heritage-certificates |
 | Certificate prices & delivery | https://www.britishmotormuseum.co.uk/archive/certificate-costs-and-delivery |
@@ -95,4 +106,4 @@ What is on the pedal-box vehicle identification plate (Defender 2007–2016):
 
 ---
 
-*Data status: lrworkshop decode could not be scraped (Cloudflare block, HTTP 403 — see §5 note); the VIN decode above is confirmed against the VIN key in docs/08 §2. Certificate prices and coverage are from the British Motor Museum's own pages (verified live). JLR Classic and Microcat routes are labelled leads where unverified.*
+*Data status: lrworkshop decode could not be scraped (Cloudflare block, HTTP 403 — see §5 note); the VIN decode above is confirmed against the VIN key in docs/08 §2, and the §3.5 build-date-estimator content was supplied by the vehicle owner from the lrworkshop build-date page (2026-11-29). Certificate prices and coverage are from the British Motor Museum's own pages (verified live). JLR Classic and Microcat routes are labelled leads where unverified.*
