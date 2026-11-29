@@ -49,6 +49,10 @@ Extraction/verification method for the ERL: text-extracted with `pdftotext -layo
 
 Source: [defender2.net gallery — Defender 2.4D Maintenance Check Sheet (miles)](https://www.defender2.net/gallery/albums/userpics/11337/Defender%202.4D%20Maintenance%20Check%20Sheet%20-%20miles.pdf)
 
+## 1b. Device documentation (non-vehicle sources)
+
+[13-obd-port-and-ultragauge.md](13-obd-port-and-ultragauge.md) additionally references the UltraGauge manufacturer's own documentation — the UltraGauge EM Plus User Manual (v1.03, ultra-gauge.com) and the UltraGauge MX 1.3 supplement — for device capabilities, menu structure and X-Gauge/EM model distinctions. These are cited only for the behaviour of the scan tool itself; every vehicle fact in doc 13 comes from the Land Rover publications above.
+
 ## Extraction status and honesty note
 
 The full WSM is a 1212-page copyrighted publication. This repository:
