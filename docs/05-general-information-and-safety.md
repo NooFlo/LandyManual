@@ -1,10 +1,10 @@
-# General information and safety — Defender 110 2.4 TDI (2011)
+# General information and safety — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Extracted from Workshop Manual Defender MY2007–ON (WSM-8935), Section 100 — General Information.
 
 ## Vehicle covered
 
-- Land Rover Defender 110, 2011 model year.
+- Land Rover Defender 110 Station Wagon (5-door), 2010 model year, LHD — VIN SALLDHMS8AA790935 (see [16-vehicle-identity.md](16-vehicle-identity.md)).
 - Engine: **2.4L Duratorq-TDCi HPCR (Puma)** — high-pressure common-rail diesel, designated throughout the workshop manual as *"2.4L Duratorq-TDCi HPCR — Puma"*.
 - Transmission: 6-speed manual gearbox **MT82** with transfer case (permanent four-wheel drive).
 - The workshop manual applies to all Defender models from 2007 model year (MY2007–ON); the official maintenance check sheet covers *"Defender (2.4D) (all models from 07MY on)"*.

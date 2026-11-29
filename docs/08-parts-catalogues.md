@@ -1,10 +1,10 @@
-# Parts catalogues and exploded drawings — Defender 110 2.4 TDI (2011)
+# Parts catalogues and exploded drawings — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Where to find assembly/exploded drawings with part numbers for every assembly, plus VIN-based part identification (essential on the Puma Defender) and extracted genuine part numbers.
 
 ## 1. Official JLR parts source — Defender 2007–2016 (L316)
 
-**[Jaguar Land Rover Classic Parts — Defender 2007–2016 (L316)](https://parts.jaguarlandroverclassic.com/parts/index/hierarchy/id/10/brand/land-rover/)** is the official online parts catalogue for this vehicle. Browsing hierarchy (each category opens exploded-view drawings with callout IDs and genuine part numbers):
+**[Jaguar Land Rover Classic Parts — Defender 2007–2016 (L316)](https://parts.jaguarlandroverclassic.com/parts/index/hierarchy/id/10/brand/land-rover/)** is the official online parts catalogue for this vehicle. **A full local harvest of this catalogue (all 19 categories, 559 exploded drawings) exists at [`../jlr-classic-parts/`](../jlr-classic-parts/README.md); its 19 category part tables + structured harvest JSON are mirrored in this repo at [`parts-harvest/`](../parts-harvest/README.md) (the 552 official SVG drawings are local-only — see `../MANIFEST.md`).** Browsing hierarchy (each category opens exploded-view drawings with callout IDs and genuine part numbers):
 
 | Category | Category |
 |---|---|
@@ -40,7 +40,7 @@ VIN breakdown (17 characters):
 | 11 | Manufacturing plant | A = Solihull UK · C = Zimbabwe · D = Thailand · F = Knocked-down kit · J = Malaysia · K = Kenya · P = Pakistan · W = Turkey |
 | 12–17 | Serial number | e.g. 444247 |
 
-Example: `SALLDHMP7DA444247` = Defender 110, 5-door station wagon, 2.2 EU5, RHD 6-speed manual, 2013 MY, Solihull. **A 2011 Defender 110 2.4 has `SALLDH?S7…BA` / `SALLDH?T…BA`-pattern VINs (model-year code B, engine code S or T).** VIN locations: stamped RH side of chassis toward the rear of the front lashing eye; bottom of the windscreen glass (RH side, visible externally); plate on the brake pedal box in the engine compartment.
+Example: `SALLDHMP7DA444247` = Defender 110, 5-door station wagon, 2.2 EU5, RHD 6-speed manual, 2013 MY, Solihull. **This vehicle — VIN `SALLDHMS8AA790935` — is a 2010 MY car (model-year code A, not B) with engine code S (2.4 EU4), position 9 = 8 (LHD 6-speed manual), body M (5-door station wagon), built Solihull; it sits BEFORE the BA→CA (2.4→2.2) and DA444246 change points.** VIN locations: stamped RH side of chassis toward the rear of the front lashing eye; bottom of the windscreen glass (RH side, visible externally); plate on the brake pedal box in the engine compartment.
 
 ## 3. Free PDF catalogue — Rimmer Bros QuickFinder (Defender 2007 on, Edition 2.1)
 
@@ -50,7 +50,7 @@ Assembly-by-assembly contents: Service Kits · Filtration · Wipers · Windscree
 
 Part-number key: plain number = Genuine (Land Rover boxed); `P1` suffix = OEM; `P` suffix = aftermarket.
 
-### Extracted genuine part numbers (2011 2.4-relevant)
+### Extracted genuine part numbers (2.4-relevant — apply to this 2010 MY car, VIN SALLDHMS8AA790935)
 
 **Service kit** (air + fuel + oil filter + sump plug with seal):
 - 2.4L & 2.2L up to VIN DA444246 (element-type oil filter): **LL1539** (Land Rover), LL1539BM (Bearmach)
@@ -77,6 +77,8 @@ Part-number key: plain number = Genuine (Land Rover boxed); `P1` suffix = OEM; `
 
 ## 4a. Gap 3 — documents with exploded/assembly drawings (audit)
 
+**Update (2026-11-29): Gap 3 is now CLOSED — a full harvest of the JLR Classic Parts catalogue exists locally at [`../jlr-classic-parts/`](../jlr-classic-parts/README.md) (559 exploded drawings, including 552 official SVG vector files, 19 category part tables, and the structured `l316-parts-harvest.json`). A VIN-filtered parts list for this car (A790935) is produced as `docs/17-vin-filtered-parts.md`.** The original audit finding is kept below for the record.
+
 **Finding: there is no freely downloadable official Land Rover PDF parts catalogue for the Puma (L316) Defender.** The official exploded-view drawings with callout IDs and part numbers for this vehicle live in the Microcat-based **JLR Classic Parts** website as interactive diagrams (specification data, schematic diagrams and supersession information per assembly). Free downloadable documents that cover assemblies:
 
 1. **JLR Classic Parts (official, interactive):** the assembly tree is bot-fetchable per category. URL pattern: `https://parts.jaguarlandroverclassic.com/parts/index/hierarchy/id/<model.category[.subcategory]>/brand/land-rover/`. Verified example — **Front Axle** (`id/10.55838.56333/`) lists the exploded-drawing groups with VIN applicability: Case Assembly Front, Crownwheel & Pinion (Front 2-Pin / Front 4-Pin), Differential Assembly, Drive Shafts, Front Axle Assembly (90/110/130 wheelbase), Front Axle Hub, Swivel Pin Housing — all `((V)FROM7A000001)`. Each group opens the drawing with callout IDs and part numbers in a browser. Category IDs found: Axles & Suspension `10.55838` (Front Axle `…56333`), Body & Chassis `10.55839` (Chassis `…56339`).
@@ -95,10 +97,10 @@ These pre-date the Puma and are only valid for carry-over chassis/body assemblie
 - [Defender XD & Ambulance commercial Parts Catalogue 1999](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_2320D-128-721-1999_Defender_XD_and_Ambulance_commercial_Parts_Catalogue.pdf)
 - [Full document index](https://www.fuddymuckers.co.uk/rtfm/Defender/)
 
-## How to order the right part for a 2011 Defender 110 2.4
+## How to order the right part for this Defender 110 (2010 MY 2.4, VIN SALLDHMS8AA790935)
 
-1. Read your **VIN** (three locations listed above). Confirm model year B (2011) and engine S/T (2.4).
+1. Read your **VIN** (three locations listed above). Confirm model year A (2010) and engine S (2.4) — this car's VIN decodes: H = 110, M = 5-door station wagon, S = 2.4 litre EU4, 8 = LHD 6-speed manual, A = 2010 MY, A = Solihull, serial 790935.
 2. Identify the assembly in the Workshop Manual index ([01-workshop-manual-index.md](01-workshop-manual-index.md)) to name the component precisely.
 3. Look up the exploded drawing: JLR Classic Parts (L316) category → diagram → callout ID → part number, or the QuickFinder PDF assembly section.
-4. Respect the **VIN change points** (e.g. DA444246 boundary for oil-filter type; BA→CA boundary for the 2.4→2.2 engine change) — a 2011 2.4 always sits before these.
+4. Respect the **VIN change points** (e.g. DA444246 boundary for oil-filter type; BA→CA boundary for the 2.4→2.2 engine change) — this 2010 MY 2.4 (A790935) sits before these.
 5. Check supersessions with the supplier; genuine Land Rover parts are recommended (see [05-general-information-and-safety.md](05-general-information-and-safety.md)).

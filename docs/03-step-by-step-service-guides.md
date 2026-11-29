@@ -1,4 +1,4 @@
-# Step-by-step service guides — Defender 110 2.4 TDI (2011)
+# Step-by-step service guides — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Each guide follows the workshop manual (WSM-8935) and the official maintenance check sheet (JLR12 63 10_1E). Every guide states the WSM section that holds the authoritative Specification, torque wrench settings and detailed steps — always confirm against the manual before starting work.
 

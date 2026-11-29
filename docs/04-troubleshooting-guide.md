@@ -1,4 +1,4 @@
-# Troubleshooting guide — Defender 110 2.4 TDI (2011)
+# Troubleshooting guide — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Symptom-first troubleshooting map for the Defender 110 2.4 TDI (Puma), based on the Diagnosis and Testing procedures of the Workshop Manual Defender MY2007–ON (WSM-8935). For every symptom, start with the WSM *Diagnosis and Testing* block of the listed section — the manual's structured diagnostics are designed to be used together with the Land Rover **T4** fault diagnostic equipment (WSM 100-00, *Fault Diagnostic Equipment*), which can interrogate the electronic systems for stored faults.
 

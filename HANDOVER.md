@@ -1,10 +1,10 @@
-# Handover — Defender 110 2.4 TDI (2011) documentation, gap-closure session
+# Handover — Defender 110 Station Wagon 2.4 TDI (2010 MY) documentation, gap-closure session
 
 This document hands the project to a local session whose goal is to close every gap listed in [docs/10-coverage-audit.md](docs/10-coverage-audit.md), starting with Gap 1 (torque wrench settings and fluid capacities).
 
 ## 1. Project context and rules
 
-- **Vehicle:** Land Rover Defender 110, 2011 model year, 2.4 TDI (2.4L Duratorq-TDCi HPCR "Puma", 6-speed MT82, permanent 4WD). VIN pattern: model-year code `B` (2011), engine code `S` (2.4 EU4) or `T` (2.4 ROW) — see [docs/08-parts-catalogues.md](docs/08-parts-catalogues.md).
+- **Vehicle:** Land Rover Defender 110 Station Wagon (5-door), **2010 model year**, LHD, VIN **SALLDHMS8AA790935** — model-year code `A` (2010), engine code `S` (2.4 EU4), VIN position 9 = `8` = LHD 6-speed manual; 2.4L Duratorq-TDCi HPCR "Puma", 6-speed MT82, permanent 4WD — see [docs/08-parts-catalogues.md](docs/08-parts-catalogues.md).
 - **Sourcing rule (hard):** all vehicle information must come from the official Land Rover workshop documentation (the publications in [docs/00-sources.md](docs/00-sources.md) plus the wiring/battery/parts publications listed below). No forums, no third-party guides, no model memory.
 - **Honesty rule (hard):** never invent a torque value, capacity, pin assignment or part number. If it can't be extracted, write "refer to WSM section X Specification" and say so in the doc. Every extracted fact should be traceable to a publication.
 - **Repo:** `NooFlo/LandyManual`, GitHub delivery via existing draft **PR #1** on branch `vibe/defender-24-tdi-docs-382c66`. Continue committing and pushing to that same branch (update the PR in place; never delete the branch). `gh` CLI is authenticated. No PR template in the repo.
@@ -97,3 +97,7 @@ When done, update `docs/10-coverage-audit.md` statuses (✅/🔶/❌) and this H
 - `docs/11-torques-and-capacities.md` exists, populated from extracted WSM data (or, if extraction is impossible, an honest scaffold + a clear request to the user for the WSM PDF).
 - Gaps 2–6 either closed with extracted content or explicitly closed-out with the blocker recorded in `docs/10-coverage-audit.md`.
 - All changes pushed to the PR branch; PR #1 updated; user informed of what closed and what remains blocked.
+
+## 8. Session-3 update (full-fleet extraction, 2026-11-29)
+
+Vehicle re-anchored to the actual car: **2010 MY Defender 110 5-door Station Wagon, LHD, VIN SALLDHMS8AA790935** (was mislabelled 2011). Parallel agents closed every remaining extraction gap: docs 16 (vehicle identity), 17 (VIN-filtered parts, 326/559 drawings), 18 (build-record routes), 19 (Owner's Handbook — gap 5 closed, engine oil fill 7.0 L), 20 (all DTC pinpoint tests), 21–30 (every remaining WSM procedure range at doc-14 depth), 31 (special tools), 32 (ERL repair kits), 33 (live supersession chains), 07c (214 EWD sheet images), water-ingress illustrations referenced in doc 12, parts-harvest/ mirrored into the repo. Remaining open items are listed in docs/10 §"Session-3 update" — all need the physical car or non-LR sources. The RHD EWD "gap" is dropped: the car is LHD.

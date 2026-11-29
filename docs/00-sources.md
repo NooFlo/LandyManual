@@ -1,6 +1,6 @@
 # Workshop documentation — sources
 
-All technical content in this documentation set for the **Land Rover Defender 110 2.4 TDI (2011 model year)** is derived exclusively from the official Land Rover workshop documentation listed below. No information has been taken from forums, owner anecdote, or third-party guides.
+All technical content in this documentation set for the **Land Rover Defender 110 Station Wagon (5-door) 2.4 TDI, 2010 model year** (VIN **SALLDHMS8AA790935**, LHD) is derived exclusively from the official Land Rover workshop documentation listed below. No information has been taken from forums, owner anecdote, or third-party guides.
 
 ## 1. Workshop Manual — Defender MY2007–ON (WSM-8935)
 
@@ -8,7 +8,7 @@ All technical content in this documentation set for the **Land Rover Defender 11
 - **Publication reference:** WSM-8935 (revision 2010.06)
 - **Publisher:** Land Rover Ltd., Banbury Road, Lighthorne, Warwick, CV35 0RG
 - **Size:** 5 sections, 1212 pages
-- **Coverage:** Defender (2.4L Duratorq-TDCi HPCR "Puma" engine), all models from 2007 model year onward — this includes the 2011 Defender 110 2.4 TDI.
+- **Coverage:** Defender (2.4L Duratorq-TDCi HPCR "Puma" engine), all models from 2007 model year onward — this includes this 2010 MY Defender 110 Station Wagon 2.4 (VIN SALLDHMS8AA790935).
 
 The manual is structured into five sections:
 
@@ -33,7 +33,7 @@ The following official publications were also supplied as local PDFs and fully e
 
 | Publication | Part No. | Local file | Extracted into |
 |---|---|---|---|
-| Defender Electrical Reference Library (1a), VIN 412051 > | JLR 16 25 21_1E (2011) | `DEF_JLR-16-25-21-1E-2011_Defender_VIN_412051_On_Electrical_Reference_Library_1a.pdf` (53 MB) | 07b-connector-pin-tables.md — all 303 connectors, 1,729 wire rows |
+| Defender Electrical Reference Library (1a), VIN 412051 > | JLR 16 25 21_1E (2011) | `DEF_JLR-16-25-21-1E-2011_Defender_VIN_412051_On_Electrical_Reference_Library_1a.pdf` (53 MB) | 07b-connector-pin-tables.md — all 303 connectors, 1,687 wire rows |
 | Defender Electrical Wiring Diagrams (LHD), VIN 760595 > | JLR 14 46 21_1E (03 2009) | `DEF_JLR-14-46-21-1E-200903__Electrical_Wiring_Diagrams_LHD_VIN_760595_on_1M.pdf` | 07a-wiring-circuit-extracts.md — per-circuit sheet extracts |
 | Defender Electrical Wiring Diagrams (LHD), VIN 412051 > | JLR 16 26 21_1E (10/2011) | `DEF_JLR-16-26-21-1E-2011_Defender_Electric_Wiring_Diagrams_LHD_VIN_412051_On.pdf` | 07a — differences section vs the 2009 edition |
 | Defender Water Ingress Rectification manual ("Service Rectification Processes") | — (scanned service manual) | `ilide.info-water-ingress-manual-*.pdf` (image-only; OCR'd with tesseract) | 12-water-ingress-rectification.md — curated OCR; illustrations are images in the source |
@@ -48,6 +48,10 @@ Extraction/verification method for the ERL: text-extracted with `pdftotext -layo
 - **Note:** The check sheet itself states: *"For full details regarding the operations contained in this maintenance check sheet, please refer to the workshop manual."*
 
 Source: [defender2.net gallery — Defender 2.4D Maintenance Check Sheet (miles)](https://www.defender2.net/gallery/albums/userpics/11337/Defender%202.4D%20Maintenance%20Check%20Sheet%20-%20miles.pdf)
+
+## 3. Owner's Handbook (LRL 10 02 51 801, 2007)
+
+- Working mirror URL: [fuddymuckers.co.uk — DEF_LRL-10-02-51-801-2007_Defender_Owner's_Handbook.pdf](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_LRL-10-02-51-801-2007_Defender_Owner's_Handbook.pdf) — the previously recorded URL 404s; this mirror verified working 2026-11-29. The handbook is being extracted into docs/19.
 
 ## 1b. Device documentation (non-vehicle sources)
 

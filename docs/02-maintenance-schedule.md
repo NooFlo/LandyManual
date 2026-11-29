@@ -1,4 +1,4 @@
-# Maintenance schedule — Defender 110 2.4 TDI (2011)
+# Maintenance schedule — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Extracted from the official **DEFENDER (2.4D) (ALL MODELS FROM 07MY ON) MAINTENANCE CHECK SHEET — JLR12 63 10_1E**, which directs to the workshop manual (WSM-8935, section 100-03 *Maintenance Schedules — Diesel Engines*) for full operation details.
 
