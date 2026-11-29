@@ -29,6 +29,8 @@ This document hands the project to a local session whose goal is to close every 
 | docs/07a-wiring-circuit-extracts.md | **NEW (gap-2 session):** all 74 circuit sheets of the LHD EWD 2009 + 2011-edition differences |
 | docs/07b-connector-pin-tables.md | **NEW (gap-2 session):** all 303 ERL connectors, 1,687 pin-out rows, circuit-code index; cross-verified between both printings of every page |
 | docs/12-water-ingress-rectification.md | **NEW (gap-2 session):** the dedicated Water Ingress service manual (OCR'd), 25 rectification processes |
+| docs/13-obd-port-and-ultragauge.md | OBD port pin-out, scan-tool data, DTC cross-reference, UltraGauge setup |
+| docs/14-mt82-lt230-overhaul.md | **NEW (gap-7 session):** full WSM §308-03 (MT82) + §308-07A (LT230) unit-depth extraction — specs, wear limits, component descriptions, all in-vehicle repairs, removal/disassembly/assembly incl. synchronizers, special tools, page-cited |
 
 **Gap-closure session update:** the complete WSM-8935 PDF (80 MB, 1212 pages) was supplied locally and text-extracted. Gap 1 is CLOSED (docs/11); the WSM 501-25C water-leak diagnosis (Gap 6) is extracted into docs/04; WSM 100-02 jacking/lifting/recovery is extracted into docs/05.
 
@@ -76,7 +78,7 @@ Web tooling in the sandbox: `web_fetch` (HTML→markdown; works on many PDFs, re
 - **Gap 4 (parts tables):** the QuickFinder PDF truncates after ~25 pages. Attempt the older edition at `https://rimmerbros.com/images/PDFs/Defender_07_Catalogue_2018_new.pdf` alternatives (e.g. `Defender.pdf` on rimmerbros for pre-2007 — not valid for Puma-specific parts) and other open PDF parts sources for the Puma (search "Defender Puma parts list pdf"); extend `docs/08` tables only with genuine Land Rover part numbers.
 - **Gap 5 (owner-level data):** try to reach the Owner's Handbook chapters listed above; if the window is too shallow, mark blocked and rely on Gap 1's WSM data instead (prefer workshop documentation anyway).
 - **Gap 6 (water ingress):** remote copy blocked; WSM 501-25C covers diagnosis — attempt alternative hosted copies of the Defender Water Ingress Manual; if none reachable, close as "covered by WSM 501-25C reference".
-- **Gap 7 (MT82/LT230 overhaul):** WSM 308-03/308-07A already indexed; no further action unless deeper unit data is requested (out of Land Rover workshop-documentation scope).
+- **Gap 7 (MT82/LT230 overhaul): ✅ CLOSED (gap-7 session).** The full WSM §308-03 (MT82, pp. 644–730) and §308-07A (LT230, pp. 730–778) are extracted into `docs/14-mt82-lt230-overhaul.md` — specs, wear limits, component descriptions, every procedure and special tool, page-cited. A Ford/Getrag-brand MT82 service document remains outside Land Rover workshop-documentation scope; the WSM procedures are the official overhaul data for this vehicle.
 - **Gap 8 (accessories):** out of scope; no action.
 
 When done, update `docs/10-coverage-audit.md` statuses (✅/🔶/❌) and this HANDOVER's "Current state" table.
