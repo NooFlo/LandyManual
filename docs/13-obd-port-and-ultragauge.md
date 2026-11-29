@@ -76,7 +76,7 @@ Gauge availability is vehicle-dependent in any case; the UltraGauge displays an 
 
 ### 2.3 DTC cross-reference — the 5-digit codes a generic tool will show
 
-The WSM lists 137 seven-digit DTCs for this vehicle (all systems). The table below lists the **80 unique 5-digit base codes** extracted from the WSM's DTC indices — this is what a generic scan tool (including the UltraGauge) will display. Full descriptions, possible causes and pinpoint tests are in the WSM DTC Index for each system: engine controls §303-14 (pp. ~601–616), cooling §303-03 (p. 450), etc.
+The WSM lists 137 seven-digit DTCs for this vehicle (all systems). The table below lists the **80 unique 5-digit base codes** extracted from the WSM's DTC indices — this is what a generic scan tool (including the UltraGauge) will display. Full descriptions, possible causes and pinpoint tests are in the WSM DTC Index for each system: engine controls §303-14 (pp. ~601–616), cooling §303-03 (p. 450), etc. **The complete per-code pinpoint data (all 11 DTC indices, 160 unique 7-digit codes / 62 unique 5-digit bases — the exact, fully-rebuilt counts) is now extracted in [20-dtc-pinpoint-tests.md](20-dtc-pinpoint-tests.md); use it for the test steps behind every code below.**
 
 | Code | Description (WSM DTC Index) |
 |---|---|

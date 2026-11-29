@@ -1,4 +1,4 @@
-# Battery care and electrical drain testing — Defender 110 2.4 TDI (2011)
+# Battery care and electrical drain testing — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Extracted from the official **Battery Care Manual (JLR 13 65 10_1E, Edition 1, © 2008 Land Rover Ltd)**, supplemented by WSM section 414 (Battery, Mounting and Cables / Charging System).
 

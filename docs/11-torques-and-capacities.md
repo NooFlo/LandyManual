@@ -1,4 +1,4 @@
-# Torques and capacities — Defender 110 2.4 TDI (2011)
+# Torques and capacities — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Every torque wrench setting, fluid capacity, fluid specification and key wear limit in this document was extracted directly from the **Specification blocks (and, where noted, the procedures) of the official Workshop Manual Defender MY2007–ON (WSM-8935, 2010.06)**, the complete 1212-page publication. Page citations ("p. N of 1212") are given for every table so each value can be traced to the source.
 

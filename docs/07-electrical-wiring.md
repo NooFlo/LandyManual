@@ -1,4 +1,4 @@
-# Electrical wiring — Defender 110 2.4 TDI (2011)
+# Electrical wiring — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Wiring harness, connector and cable-colour information for the Defender 2.4 (Puma) is published by Land Rover in two dedicated publications, separate from the Workshop Manual's Electrical section. This page documents them and explains exactly how to read the diagrams.
 
@@ -12,25 +12,29 @@ Wiring harness, connector and cable-colour information for the Defender 2.4 (Pum
 | Publication | Part No. | Date | Applicability |
 |---|---|---|---|
 | Defender Electric Wiring Diagrams **(RHD)** | JLR 13 30 10_2E | 08/2008 | Defender (RHD), VIN 751063 > |
+| Defender Electric Wiring Diagrams **(LHD)** | JLR 13 30 21_2E | 08/2008 | Defender (LHD), VIN 751063 > |
 | Defender Electric Wiring Diagrams **(LHD)** | JLR 14 46 21_1E | 03/2009 | Defender (LHD), VIN 760595 > |
 | Defender Electric Wiring Diagrams (TD4 2007) | JLR 13 30 21_1E | 09/2007 | Early 2007 MY cars |
-| Defender Puma 60th Anniversary EWD — Supplement | JLR 13 65 10_1E | 06/2008 | 60th Anniversary models |
+| Defender Puma 60th Anniversary EWD — Supplement | JLR 13 65 10_1E | 06/2008 | 60th Anniversary models † |
 | Defender Electrical Reference Library (ERL) | JLR 16 25 21_1E | 2011 | Defender VIN 412051 > — **the** connector/pinout reference for 2011 cars |
 | Defender MY07 Electrical Reference Library | JLR 12 61 10_1E | — | MY07 on |
+
+† **Source-numbering collision:** the mirror filenames show both this supplement and the Battery Care Manual carrying the number **JLR 13 65 10_1E** (both dated 06/2008). Supplement: [DEF_JLR-13-65-10-1E-200806_Electrical_Wiring_Diagrams_60th_Anniversary-_Supplement.pdf](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_JLR-13-65-10-1E-200806_Electrical_Wiring_Diagrams_60th_Anniversary-_Supplement.pdf); Battery Care Manual: [DEF_JLR13-65-10-1E-2008_Battery_Care_Manuel__Edition_1.pdf](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_JLR13-65-10-1E-2008_Battery_Care_Manuel__Edition_1.pdf) — one publication number was evidently reused by JLR for two different documents.
 
 - **Wiring Diagrams** = full circuit diagrams with wire colours, cross-sections, connector and pin references, fuses/links, splices, header joints and ground distribution.
 - **Electrical Reference Library (ERL)** = "provides detailed connector information": connector face views, cavity/pin layouts, and the Service Repair Kits for harness repair. Both publications reference each other.
 
 Openly hosted copies (Land Rover publications, mirrored for preservation):
 - RHD EWD: [fuddymuckers.co.uk — JLR 13 30 10_2E (RHD)](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_JLR-13-30-10-2E-200808_Defender_RHD_Electrical_Wiring_Diagrams.pdf)
+- LHD EWD (2008 edition): [fuddymuckers.co.uk — JLR 13 30 21_2E (LHD, VIN 751063 on)](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_JLR-13-30-21-2E-200808_Electrical_Wiring_Diagrams_Defender_LHD_VIN_751063_On.pdf) *(verified downloadable 2026-11-29)*
 - LHD EWD: [fuddymuckers.co.uk — JLR 14 46 21_1E (LHD, VIN 760595 on)](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_JLR-14-46-21-1E-200903__Electrical_Wiring_Diagrams_LHD_VIN_760595_on_1M.pdf)
 - LHD EWD (2011 MY, VIN 412051 on): [JLR 16 26 21_1E](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_JLR-16-26-21-1E-2011_Defender_Electric_Wiring_Diagrams_LHD_VIN_412051_On.pdf)
 - 2011 ERL: [JLR 16 25 21_1E (VIN 412051 on)](https://www.fuddymuckers.co.uk/rtfm/Defender/DEF_JLR-16-25-21-1E-2011_Defender_VIN_412051_On_Electrical_Reference_Library_1a.pdf) *(53 MB)*
 - Full document list: [fuddymuckers.co.uk /rtfm/Defender index](https://www.fuddymuckers.co.uk/rtfm/Defender/); [amicale-lr.ch Puma 2.4 documents listing](https://www.amicale-lr.ch/documents-techniques/td4/)
 
-> **Choose the correct book for your VIN and hand of drive.** A 2011 Defender 110 falls in the VIN 412051 > range: use the 2011 ERL for connector/pin layouts, plus the EWD matching your LHD/RHD build.
+> **Choose the correct book for your VIN and hand of drive.** This vehicle is a 2010 MY Defender 110 Station Wagon, LHD, VIN **SALLDHMS8AA790935** (serial 790935) — a serial that falls inside the applicability ranges of **both** LHD EWDs (the 2009 edition JLR 14 46 21_1E, VIN 760595 >, and the 2011 edition JLR 16 26 21_1E, VIN 412051 >) **and** the 2011 ERL (JLR 16 25 21_1E, VIN 412051 >). Both LHD EWD editions therefore apply to this car; an on-car determination checklist for establishing which edition's circuits match this individual vehicle follows in [16-vehicle-identity.md](16-vehicle-identity.md).
 
-**Extraction note (verified):** all three fuddymuckers EWD PDFs (2.4–2.6 MB) are freely downloadable and text-extractable. The 2011 LHD edition (JLR 16 26 21_1E, 10/2011) additionally prints the **wire length in millimetres on every wire** (format `colour,CSA,length`, e.g. `W,4.0D,140`), making it the richest source for harness data. A text mirror at dokumen.tips is bot-blocked — use the PDFs.
+**Extraction note (verified):** the three EWD PDFs above that were fully mined (RHD 2008, LHD 2009, LHD 2011; 2.4–2.6 MB) are freely downloadable and text-extractable. The 2011 LHD edition (JLR 16 26 21_1E, 10/2011) additionally prints the **wire length in millimetres on every wire** (format `colour,CSA,length`, e.g. `W,4.0D,140`), making it the richest source for harness data. A text mirror at dokumen.tips is bot-blocked — use the PDFs.
 
 ## How to read the circuit diagrams (from the publications' "Using this publication")
 

@@ -1,4 +1,4 @@
-# References and further resources — Defender 110 2.4 TDI (2011)
+# References and further resources — Defender 110 Station Wagon 2.4 TDI (2010 MY)
 
 Curated external references relevant to this documentation set. The technical content in this repo remains derived only from the official workshop documentation listed in [00-sources.md](00-sources.md).
 
