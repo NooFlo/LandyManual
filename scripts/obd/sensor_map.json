@@ -1,0 +1,311 @@
+{
+  "_comment": "Defender 110 2.4 TDI (Puma) — sensor/connector map and WSM specifications for the OBD context-join tool. Connector descriptions and locations are as printed in the Electrical Reference Library (JLR 16 25 21_1E, 2011), extracted in docs/07b-connector-pin-tables.md. Specs are from WSM-8935 and the Battery Care Manual as cited.",
+  "sensors": {
+    "CHT_ECT": {
+      "name": "Cylinder head / engine coolant temperature sensor",
+      "connectors": [
+        {"id": "C2256", "desc": "Sensor Engine Coolant Temperature(ECT)", "loc": "Front LH side of engine compartment"}
+      ],
+      "wsm": "WSM-8935 303-14 (pp. 590-591); the CHT sensor measures cylinder head temperature, not coolant temperature (303-03, p. 315)"
+    },
+    "MAPT": {
+      "name": "Manifold absolute pressure and temperature (MAPT/TMAP) sensor",
+      "connectors": [
+        {"id": "C1558", "desc": "Sensor-Temperature and Manifold-Absolute Pressure (TMAP)", "loc": "LH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-14"
+    },
+    "MAF": {
+      "name": "Mass air flow (MAF) sensor",
+      "connectors": [
+        {"id": "C0149", "desc": "Sensor-Mass air-flow (MAF)", "loc": "RH side of engine compartment"}
+      ],
+      "wsm": "WSM-8935 303-14"
+    },
+    "APP": {
+      "name": "Accelerator pedal position (APP) sensor (2 tracks)",
+      "connectors": [
+        {"id": "C1589", "desc": "Sensor-Position-Accelerator pedal", "loc": "Beneath footwell carpet - LH side (LHD)"},
+        {"id": "C0787", "desc": "Sensor-Position-Accelerator pedal", "loc": "Beneath footwell carpet - RH side (RHD)"}
+      ],
+      "wsm": "WSM-8935 303-14"
+    },
+    "TP": {
+      "name": "Throttle position (TP) sensor",
+      "connectors": [
+        {"id": "C0175", "desc": "Sensor-Throttle-position (TP)", "loc": "LH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-14"
+    },
+    "CKP": {
+      "name": "Crankshaft position (CKP) sensor (Hall effect)",
+      "connectors": [
+        {"id": "C0168", "desc": "Sensor-Crankshaft-position (CKP)", "loc": "RH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-14 (rear of engine block, LH side; square-wave signal proportional to engine speed)"
+    },
+    "CMP": {
+      "name": "Camshaft position (CMP) sensor",
+      "connectors": [
+        {"id": "C0176", "desc": "Sensor-Camshaft-position (CMP)", "loc": "LH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-14"
+    },
+    "IAT_CHARGE": {
+      "name": "Charge air / intake air temperature sensor(s)",
+      "connectors": [
+        {"id": "C2870L", "desc": "Sensor-Temperature-Air charge", "loc": "LH side of engine compartment (LHD)"},
+        {"id": "C2870R", "desc": "Sensor-Temperature-Air charge", "loc": "LH side of engine compartment (RHD)"}
+      ],
+      "wsm": "WSM-8935 303-12 (charge air cooling)"
+    },
+    "EOP": {
+      "name": "Engine oil pressure (EOP) sensor/switch",
+      "connectors": [
+        {"id": "C0187", "desc": "Switch-Oil pressure", "loc": "LH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-14; spec 303-01 p. 290"
+    },
+    "FRP": {
+      "name": "Fuel rail pressure sensor",
+      "connectors": [
+        {"id": "C2467", "desc": "Sensor-Pressure-Fuel rail", "loc": "Top of engine - LH side"}
+      ],
+      "wsm": "WSM-8935 303-14 / 303-04A"
+    },
+    "FRT": {
+      "name": "Fuel rail temperature sensor",
+      "connectors": [
+        {"id": "C2251", "desc": "Fuel rail temperature sensor", "loc": "LH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-04A"
+    },
+    "SCV": {
+      "name": "Suction control valve (on the high-pressure fuel injection pump)",
+      "connectors": [],
+      "wsm": "WSM-8935 303-04A Fuel Charging and Controls"
+    },
+    "INJECTORS": {
+      "name": "Fuel injectors 1-4 (HPCR)",
+      "connectors": [
+        {"id": "C0522", "desc": "Fuel injector-No.1", "loc": "Top of engine"},
+        {"id": "C0523", "desc": "Fuel injector-No.2", "loc": "Top of engine"},
+        {"id": "C0524", "desc": "Fuel injector-No.3", "loc": "Top of engine"},
+        {"id": "C0525", "desc": "Fuel injector-No.4", "loc": "Top of engine"}
+      ],
+      "wsm": "WSM-8935 303-04A"
+    },
+    "VGT": {
+      "name": "Variable geometry turbocharger — vane actuator",
+      "connectors": [
+        {"id": "C2519", "desc": "Actuator-Vane VGT", "loc": "RH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-04B Turbocharger"
+    },
+    "EGR_VALVE": {
+      "name": "Exhaust gas recirculation (EGR) valve (electronically controlled, water cooled)",
+      "connectors": [
+        {"id": "C0272", "desc": "Throttle-EGR-Inlet", "loc": "LH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-08"
+    },
+    "GLOW_PLUGS": {
+      "name": "Glow plugs and glow plug control",
+      "connectors": [
+        {"id": "C0189", "desc": "ECU-Glow plug", "loc": "Rear LH side of engine compartment"},
+        {"id": "C0190", "desc": "ECU-Glow plug", "loc": "Rear LH side of engine compartment"},
+        {"id": "C0476", "desc": "Glow plug", "loc": "LH side of engine"},
+        {"id": "C0477", "desc": "Glow plug", "loc": "LH side of engine"},
+        {"id": "C0478", "desc": "Glow plug", "loc": "LH side of engine"},
+        {"id": "C0479", "desc": "Glow plug", "loc": "LH side of engine"}
+      ],
+      "wsm": "WSM-8935 303-07"
+    },
+    "VSS": {
+      "name": "Vehicle speed transducer",
+      "connectors": [
+        {"id": "C0195", "desc": "Speed transducer", "loc": "Rear of transfer box"}
+      ],
+      "wsm": "WSM-8935 303-14 (ECM receives a vehicle speed signal)"
+    },
+    "BRAKE_SWITCH": {
+      "name": "Brake pedal switches",
+      "connectors": [
+        {"id": "C0029L", "desc": "Switch-Brake pedal", "loc": "Driver footwell"},
+        {"id": "C0075L", "desc": "Switch-Brake pedal", "loc": "Driver footwell"}
+      ],
+      "wsm": "WSM-8935 419-01 / DTC index"
+    },
+    "CLUTCH_SWITCH": {
+      "name": "Clutch pedal switch",
+      "connectors": [
+        {"id": "C0667L", "desc": "Switch-Clutch pedal", "loc": "Rear LH side of engine compartment (LHD)"},
+        {"id": "C0667R", "desc": "Switch-Clutch pedal", "loc": "Rear RH side of engine compartment (RHD)"}
+      ],
+      "wsm": "WSM-8935 303-06 / DTC index"
+    },
+    "ECM": {
+      "name": "Engine control module (ECM)",
+      "connectors": [
+        {"id": "C0872", "desc": "Engine control-module (ECM)", "loc": "Rear RH side of engine compartment"},
+        {"id": "C0411", "desc": "Engine control-module (ECM)", "loc": "Rear RH side of engine compartment"},
+        {"id": "C2518", "desc": "Engine control-module (ECM)", "loc": "Rear RH side of engine compartment"}
+      ],
+      "wsm": "WSM-8935 303-14 (p. 588: flash EEPROM, configurable up to 14 times)"
+    },
+    "BATTERY_CHARGING": {
+      "name": "Battery and charging system (smart generator)",
+      "connectors": [
+        {"id": "C0045", "desc": "Battery", "loc": "Beneath LH Front seat"},
+        {"id": "C0034", "desc": "Generator", "loc": "RH side of engine"},
+        {"id": "C0053", "desc": "Generator", "loc": "RH side of engine"}
+      ],
+      "wsm": "WSM-8935 414-01A (p. 906: smart regulator, set point calculated by the engine management system); Battery Care Manual (docs/09)"
+    },
+    "STARTER_RELAY": {
+      "name": "Starter relay",
+      "connectors": [
+        {"id": "C0151", "desc": "Relay-Starter (R102)", "loc": "See EWD 419-01"}
+      ],
+      "wsm": "WSM-8935 419-01 / 303-06"
+    },
+    "IMMOBILISER": {
+      "name": "Immobiliser / anti-theft (alarm ECU, transponder coil)",
+      "connectors": [
+        {"id": "C0061L", "desc": "ECU-Alarm", "loc": "Behind LH side of Instrument panel (LHD)"},
+        {"id": "C0049L", "desc": "Transponder coil", "loc": "Behind steering column cowl"}
+      ],
+      "wsm": "WSM-8935 419-01"
+    },
+    "AC_COMPRESSOR": {
+      "name": "A/C compressor clutch and relay",
+      "connectors": [
+        {"id": "C0127", "desc": "Clutch-Compressor-Air-conditioning (A/C)", "loc": "RH side of engine"}
+      ],
+      "wsm": "WSM-8935 412-01"
+    },
+    "COOLING_FAN": {
+      "name": "Electric cooling fan (in addition to the viscous fan)",
+      "connectors": [
+        {"id": "C0280A", "desc": "Fan-Condenser", "loc": "In front of the radiator"}
+      ],
+      "wsm": "WSM-8935 303-03"
+    },
+    "CAN_BUS": {
+      "name": "High speed CAN bus (ECM - cluster - ABS - diagnostic socket)",
+      "connectors": [
+        {"id": "C0040L", "desc": "Diagnostic socket (pins 6/14 = CAN-H/CAN-L)", "loc": "Behind LH side of Instrument panel"}
+      ],
+      "wsm": "WSM-8935 418-00 (p. 969); EWD 418-00 (p. 67)"
+    },
+    "CLUSTER": {
+      "name": "Instrument cluster",
+      "connectors": [
+        {"id": "C1040L", "desc": "Instrument cluster", "loc": "Behind instrument cluster (32-way)"}
+      ],
+      "wsm": "WSM-8935 413-01"
+    }
+  },
+  "dtc_to_sensors": {
+    "P0016": ["CKP", "CMP"],
+    "P0046": ["VGT"],
+    "P0069": ["MAPT"],
+    "P0088": ["FRP", "SCV"],
+    "P0089": ["FRP", "SCV"],
+    "P0091": ["SCV"],
+    "P0092": ["SCV"],
+    "P0095": ["IAT_CHARGE", "MAPT"],
+    "P0100": ["MAF"],
+    "P0110": ["IAT_CHARGE"],
+    "P0115": ["CHT_ECT"],
+    "P0120": ["APP", "TP"],
+    "P0220": ["APP"],
+    "P2135": ["APP"],
+    "P0180": ["FRT"],
+    "P0190": ["FRP"],
+    "P0191": ["FRP"],
+    "P0200": ["INJECTORS", "ECM"],
+    "P0201": ["INJECTORS"],
+    "P0202": ["INJECTORS"],
+    "P0203": ["INJECTORS"],
+    "P0204": ["INJECTORS"],
+    "P0261": ["INJECTORS"],
+    "P0264": ["INJECTORS"],
+    "P0267": ["INJECTORS"],
+    "P0270": ["INJECTORS"],
+    "P0299": ["VGT", "MAPT"],
+    "P0335": ["CKP"],
+    "P0340": ["CMP"],
+    "P0380": ["GLOW_PLUGS"],
+    "P0403": ["EGR_VALVE"],
+    "P0404": ["EGR_VALVE"],
+    "P0480": ["COOLING_FAN"],
+    "P0503": ["VSS"],
+    "P0520": ["EOP"],
+    "P0562": ["BATTERY_CHARGING"],
+    "P0563": ["BATTERY_CHARGING"],
+    "P0571": ["BRAKE_SWITCH"],
+    "P0602": ["ECM"],
+    "P0605": ["ECM"],
+    "P0606": ["ECM"],
+    "P0610": ["ECM"],
+    "P0615": ["STARTER_RELAY"],
+    "P0622": ["BATTERY_CHARGING"],
+    "P0623": ["BATTERY_CHARGING"],
+    "P0642": ["ECM"],
+    "P0643": ["ECM"],
+    "P0645": ["AC_COMPRESSOR"],
+    "P0651": ["ECM"],
+    "P0666": ["ECM"],
+    "P0685": ["ECM"],
+    "P0704": ["CLUTCH_SWITCH"],
+    "P1102": ["MAF"],
+    "P1103": ["MAF"],
+    "P1169": ["FRP"],
+    "P1240": ["ECM"],
+    "P1246": ["BATTERY_CHARGING"],
+    "P1293": ["INJECTORS", "ECM"],
+    "P1294": ["INJECTORS", "ECM"],
+    "P1402": ["EGR_VALVE"],
+    "P1409": ["EGR_VALVE"],
+    "P1602": ["IMMOBILISER", "ECM"],
+    "P1643": ["CAN_BUS"],
+    "P1935": ["BRAKE_SWITCH"],
+    "P2147": ["INJECTORS"],
+    "P2148": ["INJECTORS"],
+    "P2226": ["MAPT", "ECM"],
+    "P2562": ["VGT"],
+    "P2563": ["VGT"],
+    "P2635": ["SCV"],
+    "P0234": ["VGT", "MAPT"],
+    "P0235": ["MAPT"],
+    "U0001": ["CAN_BUS"],
+    "U0100": ["CAN_BUS", "ECM"],
+    "U0155": ["CAN_BUS", "CLUSTER"],
+    "U0300": ["ECM"],
+    "U0401": ["CAN_BUS", "ECM"],
+    "U2100": ["ECM", "CAN_BUS"],
+    "U2101": ["ECM", "CLUSTER"],
+    "U3000": ["ECM", "CLUSTER"]
+  },
+  "specs": {
+    "idle_speed_rpm": {"value": 900, "source": "WSM-8935 303-01 Technical Data, p. 293"},
+    "max_power": {"value": "90 kW (122 PS) at 3,500 rpm", "source": "WSM-8935 303-01, p. 293"},
+    "max_torque": {"value": "360 Nm at 2,000 rpm", "source": "WSM-8935 303-01, p. 293"},
+    "oil_pressure_idle_bar": {"value": 1.25, "source": "WSM-8935 303-01 Specification, p. 290 (minimum at idle)"},
+    "oil_pressure_2000rpm_bar": {"value": 2.0, "source": "WSM-8935 303-01 Specification, p. 290 (minimum)"},
+    "ect_normal_band_c": {"value": "75-115", "source": "WSM-8935 413-01, pp. 882-883 (dash gauge normal segment)"},
+    "ect_red_segment_c": {"value": "120-125", "source": "WSM-8935 413-01, pp. 882-883 (red segment of dash gauge)"},
+    "ocv_recharge_threshold_v": {"value": "12.49-12.54", "source": "Battery Care Manual (docs/09) - recharge required"},
+    "quiescent_drain_ma": {"value": 21.0, "source": "Battery Care Manual (docs/09) - must be < 21 mA after 30 min shutdown"},
+    "fuel_tank_110_l": {"value": 70, "source": "WSM-8935 310-01, p. 801"},
+    "fuel_tank_90_l": {"value": 56, "source": "WSM-8935 310-01, p. 801"}
+  },
+  "thresholds": {
+    "_comment": "Live-reading thresholds used by the log analyser. Values derived from the cited specs; warn levels are set below/above the official limits to give early warning.",
+    "COOLANT_TEMP": {"warn_c": 110, "basis": "normal band tops at 115 C, dash red segment starts at 120 C (WSM 413-01 pp. 882-883)"},
+    "RPM_IDLE_EXPECTED": {"value": 900, "tolerance": 100, "basis": "WSM 303-01 p. 293 idle speed 900 rpm"},
+    "CONTROL_MODULE_VOLTAGE_RUNNING_MIN": {"value": 13.0, "basis": "any healthy charging system should exceed this at speed; smart-regulator set point varies (WSM p. 906) - verify with the Battery Care Manual charging-system test if low"},
+    "CONTROL_MODULE_VOLTAGE_OFF_MIN": {"value": 12.5, "basis": "OCV below 12.49 V requires recharge (Battery Care Manual, docs/09)"}
+  }
+}
